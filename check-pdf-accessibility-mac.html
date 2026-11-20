@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to check PDF accessibility on Mac</title>
+<meta name="description" content="Step by step: what makes a PDF accessible, how to check it on a Mac with PDF Accessibility Checker, how to read the results and how to fix common problems in Word, InDesign and Acrobat.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://francescolagioni.github.io/pdfaccessibility/check-pdf-accessibility-mac.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="PDF Accessibility Checker">
+<meta property="og:title" content="How to check PDF accessibility on Mac">
+<meta property="og:description" content="Step by step: what makes a PDF accessible, how to check it on a Mac with PDF Accessibility Checker, how to read the results and how to fix common problems in Word, InDesign and Acrobat.">
+<meta property="og:url" content="https://francescolagioni.github.io/pdfaccessibility/check-pdf-accessibility-mac.html">
+<meta property="og:image" content="https://francescolagioni.github.io/pdfaccessibility/img/1-problems.png">
+<meta property="og:image:alt" content="The PDF Accessibility Checker window with a list of problems found in a PDF and a preview of the page.">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "SoftwareApplication",
+ "name": "PDF Accessibility Checker",
+ "operatingSystem": "macOS 14 or later",
+ "applicationCategory": "BusinessApplication",
+ "description": "A native Mac app that checks PDF files for the most common accessibility problems, explains them in plain language and guides the checks that stay manual. It works offline.",
+ "url": "https://francescolagioni.github.io/pdfaccessibility/",
+ "downloadUrl": "https://apps.apple.com/app/id6824969140",
+ "image": "https://francescolagioni.github.io/pdfaccessibility/img/1-problems.png",
+ "offers": [
+  {
+   "@type": "Offer",
+   "price": "0",
+   "priceCurrency": "USD",
+   "description": "Free download: complete check of one file at a time"
+  },
+  {
+   "@type": "Offer",
+   "price": "49.99",
+   "priceCurrency": "USD",
+   "description": "Pro, one-time in-app purchase: batch checks, automatic fixes, report export"
+  }
+ ],
+ "author": {
+  "@type": "Person",
+  "name": "Corrado Lagioni"
+ }
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "HowTo",
+ "name": "How to check PDF accessibility on Mac",
+ "description": "Check a PDF for the most common accessibility problems on a Mac with PDF Accessibility Checker, then fix them in the source document.",
+ "tool": [
+  {
+   "@type": "HowToTool",
+   "name": "PDF Accessibility Checker for Mac"
+  }
+ ],
+ "step": [
+  {
+   "@type": "HowToStep",
+   "position": 1,
+   "name": "Open the PDF in the app",
+   "text": "Drag the PDF onto the PDF Accessibility Checker window, choose File > Open, or right-click it in the Finder and choose Quick Actions > Check Accessibility."
+  },
+  {
+   "@type": "HowToStep",
+   "position": 2,
+   "name": "Read the summary",
+   "text": "The top of the window shows how many errors, warnings and items to review the file has, and how many pages it has."
+  },
+  {
+   "@type": "HowToStep",
+   "position": 3,
+   "name": "Go through the problems",
+   "text": "Select each problem to read what it means, see where it is on the page and how to fix it in the program that made the PDF."
+  },
+  {
+   "@type": "HowToStep",
+   "position": 4,
+   "name": "Listen to the screen reader view",
+   "text": "Open Screen Reader to see the text in tag order, with headings, lists, tables and alternative text, and have it read aloud."
+  },
+  {
+   "@type": "HowToStep",
+   "position": 5,
+   "name": "Answer the manual checks",
+   "text": "Open Manual Checks and answer the seven checks a program cannot judge, such as whether each image description is right."
+  },
+  {
+   "@type": "HowToStep",
+   "position": 6,
+   "name": "Fix the source document and check again",
+   "text": "Fix the problems in Word, Pages or InDesign, export the PDF again with accessibility turned on, and check the new file."
+  }
+ ],
+ "image": "https://francescolagioni.github.io/pdfaccessibility/img/1-problems.png"
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="site-header">
+<div class="wrap header-inner">
+<a class="brand" href="index.html">PDF Accessibility Checker</a>
+<nav aria-label="Main">
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="guide.html">Guide</a></li>
+<li><a href="articles.html" aria-current="page">Articles</a></li>
+<li><a href="support.html">Support</a></li>
+<li><a href="privacy.html">Privacy</a></li>
+<li class="lang"><a href="it/index.html" hreflang="it" lang="it" aria-label="Sito in italiano">Italiano</a></li>
+</ul>
+</nav>
+</div>
+</header>
+<main id="main" tabindex="-1">
+<div class="wrap">
+<article>
+<h1>How to check PDF accessibility on Mac</h1>
+<p class="meta">Updated November 2026.</p>
+<p class="lead">A step-by-step guide to checking whether a PDF can be used by people who rely on a screen reader, magnification or other assistive technology, using a native Mac app, and to fixing the most common problems in Word, InDesign or Acrobat.</p>
+<p><a class="button" href="https://apps.apple.com/app/id6824969140?pt=129445099&amp;ct=web-howto&amp;mt=12">Download on the Mac App Store</a></p>
+
+<h2>What makes a PDF accessible</h2>
+<p>An accessible PDF carries, besides what you see on the page, the information assistive technology needs to read it. The main parts are:</p>
+<ul>
+<li><strong>Tags</strong>: a structure that says what each part is – heading, paragraph, list, table, image – with all the content of the page linked to it. Decorative elements are marked as artifacts so they are skipped.</li>
+<li><strong>Reading order</strong>: the order of the tags must follow the logical order of the content, also with columns, sidebars and captions.</li>
+<li><strong>Alternative text</strong>: every meaningful image has a short description; decorative images have none.</li>
+<li><strong>Language</strong>: the document declares its language, so a screen reader pronounces it correctly.</li>
+<li><strong>Title</strong>: the document has a meaningful title, shown in the window instead of the file name.</li>
+<li><strong>Table headers</strong>: header cells are tagged as headers, so each data cell can be announced with its row and column.</li>
+</ul>
+<p>The standard that defines these requirements for PDF is PDF/UA (ISO 14289); for web content in general it is WCAG.</p>
+
+<h2>Check the PDF step by step</h2>
+<ol>
+<li><strong>Open the PDF in the app.</strong> Drag the PDF onto the PDF Accessibility Checker window, choose File &gt; Open, or right-click it in the Finder and choose Quick Actions &gt; Check Accessibility.</li>
+<li><strong>Read the summary.</strong> The top of the window shows how many errors, warnings and items to review the file has, and how many pages it has.</li>
+<li><strong>Go through the problems.</strong> Select each problem to read what it means, see where it is on the page and how to fix it in the program that made the PDF.</li>
+<li><strong>Listen to the screen reader view.</strong> Open Screen Reader to see the text in tag order, with headings, lists, tables and alternative text, and have it read aloud.</li>
+<li><strong>Answer the manual checks.</strong> Open Manual Checks and answer the seven checks a program cannot judge, such as whether each image description is right.</li>
+<li><strong>Fix the source document and check again.</strong> Fix the problems in Word, Pages or InDesign, export the PDF again with accessibility turned on, and check the new file.</li>
+</ol>
+
+<figure>
+<img src="img/1-problems.png" width="1280" height="800" alt="The PDF Accessibility Checker window with the file 02-wrong-language.pdf open. The summary reads 4 errors in 4 categories, 1 warning, 4 to review, 1 page. The list shows No document title, Font not embedded, Metadata not valid and No PDF/UA identification, and a warning that the declared language is not the language of the text. The selected problem shows its explanation and how to fix it in Microsoft Word and Pages, next to a preview of the page.">
+<figcaption>The Problems view: summary, problems grouped by kind, explanation and how to fix each one.</figcaption>
+</figure>
+
+<h2>How to read the results</h2>
+<ul>
+<li><span class="level-error">Error</span>: a problem that stops some people from using the document, such as an image with no alternative text or a document with no tags.</li>
+<li><span class="level-warning">Warning</span>: a problem that makes the document harder to use, or that is very likely wrong, such as a declared language that does not match the text.</li>
+<li><span class="level-review">Needs review</span>: something a program cannot judge on its own. When the app cannot be sure, it never reports a pass: it asks you to look.</li>
+</ul>
+<p>A result with no errors does not mean the document is accessible: the app finds the most common problems, and some checks stay manual.</p>
+
+<figure>
+<img src="img/2-screen-reader.png" width="1280" height="800" alt="The Screen Reader view of 03-tagged-report.pdf. On the left, the text in tag order: Heading level 1, Quarterly Service Report, a paragraph, a red notice Image, no alternative text, and a table of 4 rows with the cells Month, Requests, Solved and the figures for January, February and March, with a Read Aloud button. On the right, the page with a bar chart and the table.">
+<figcaption>The Screen Reader view shows what assistive technology will announce, in order.</figcaption>
+</figure>
+
+<h2>The checks that stay manual</h2>
+<p>Seven things need a person, and the app guides you through each of them:</p>
+<ol>
+<li>the alternative text describes each image (the app shows the images one by one next to their descriptions);</li>
+<li>the reading order is logical;</li>
+<li>what looks like a heading is tagged as a heading;</li>
+<li>table headers are the right cells;</li>
+<li>link text says where the link goes;</li>
+<li>text has enough contrast;</li>
+<li>colour is not the only way information is given.</li>
+</ol>
+<p>Until you answer them, they count as items to review.</p>
+<figure>
+<img src="img/3-manual-checks.png" width="1280" height="800" alt="The Manual Checks view with the items to check by hand: alternative text describes each image, reading order is logical, what looks like a heading is tagged as a heading, table headers are the right cells, text has enough contrast, colour is not the only way information is given. Below, Image 1 of 1 on page 1 shows a bar chart with previous and next buttons, and the same chart is highlighted on the page preview.">
+<figcaption>Manual checks, with the images shown one by one.</figcaption>
+</figure>
+
+<h2>Fixing the most common problems</h2>
+<p>Most problems are best fixed in the document the PDF came from, then exported again. The table gives the fix in Microsoft Word for Mac, Adobe InDesign and Adobe Acrobat Pro; menu names can differ slightly between versions.</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Where to fix common PDF accessibility problems">
+<table>
+<caption>Where to fix common PDF accessibility problems</caption>
+<thead><tr><th scope="col">Problem</th><th scope="col">Word</th><th scope="col">InDesign</th><th scope="col">Acrobat Pro</th></tr></thead>
+<tbody>
+<tr><th scope="row">No tags (untagged PDF)</th><td>File &gt; Save As, choose PDF, then “Best for electronic distribution and accessibility”. “Best for printing” and File &gt; Print &gt; Save as PDF produce untagged files.</td><td>In File &gt; Export &gt; Adobe PDF, turn on “Create Tagged PDF” and set the Articles panel for the reading order.</td><td>Use the accessibility tools to add tags automatically, then review them; export again from the source if you can.</td></tr>
+<tr><th scope="row">No document title, or the file name shown instead</th><td>Set File &gt; Properties &gt; Title before exporting.</td><td>Set File &gt; File Info &gt; Title, and in the export dialog choose Display Title: Document Title.</td><td>File &gt; Document Properties: set the title on Description, and “Show: Document Title” on Initial View.</td></tr>
+<tr><th scope="row">Missing or wrong language</th><td>Select all the text and set Tools &gt; Language, then export again. Word may declare the language of its interface: check the result.</td><td>Set the language in the paragraph styles (Advanced Character Formats) and in the export dialog.</td><td>File &gt; Document Properties &gt; Advanced: set the language.</td></tr>
+<tr><th scope="row">Image without alternative text</th><td>Right-click the image &gt; View Alt Text, write a description or tick “Mark as decorative”.</td><td>Object &gt; Object Export Options &gt; Alt Text, or mark the image as Artifact if it is decorative.</td><td>Use the accessibility tools to set alternate text for each figure.</td></tr>
+<tr><th scope="row">Headings out of order</th><td>Use Heading 1, Heading 2 and so on in order; do not pick a heading style for its look.</td><td>Map heading styles to H1, H2, H3 in order in Edit All Export Tags.</td><td>Change the tag type in the tags or reading order tools.</td></tr>
+<tr><th scope="row">Table without header cells</th><td>Select the first row, Table Properties &gt; Row &gt; “Repeat as header row at the top of each page”.</td><td>Table &gt; Convert Rows &gt; To Header.</td><td>Mark the header cells as TH in the table editor of the reading order tool.</td></tr>
+<tr><th scope="row">Font not embedded</th><td>Word &gt; Preferences &gt; Save &gt; “Embed fonts in the file”, then export again.</td><td>Use a PDF preset that embeds all fonts.</td><td>Export again from the source; embedding fonts after the fact is not reliable.</td></tr>
+</tbody>
+</table>
+</div>
+<p>Pages users can find specific advice in <a href="pages-pdf-accessibility.html">our test of accessible PDF export from Pages</a>. Pro can fix the language, title and metadata of an existing PDF for you, saved as a new file; see <a href="set-pdf-language-title-mac.html">how to set the language and title of a PDF on Mac</a>.</p>
+
+<h2>Learn more</h2>
+<ul>
+<li><a href="pac-alternative-mac.html">PAC alternative for Mac: how the Mac options compare</a></li>
+<li><a href="european-accessibility-act-pdf-checklist.html">European Accessibility Act: PDF accessibility checklist</a></li>
+<li><a href="guide.html">The full guide to PDF Accessibility Checker</a></li>
+</ul>
+<p><a class="button" href="https://apps.apple.com/app/id6824969140?pt=129445099&amp;ct=web-howto&amp;mt=12">Download on the Mac App Store</a></p>
+
+</article>
+</div>
+</main>
+<footer class="site-footer">
+<div class="wrap">
+<p class="disclaimer">PDF Accessibility Checker helps you find the most common accessibility problems in PDF files and guides the checks that stay manual. It does not certify legal conformance with any law or standard.</p>
+<p><a href="pac-alternative-mac.html">PAC alternative for Mac</a> · <a href="check-pdf-accessibility-mac.html">How to check PDF accessibility on Mac</a> · <a href="european-accessibility-act-pdf-checklist.html">EAA PDF checklist</a></p>
+<p><a href="privacy.html">Privacy policy</a> · <a href="support.html">Support and FAQ</a></p>
+<p>© 2026 Corrado Lagioni.</p>
+</div>
+</footer>
+</body>
+</html>
