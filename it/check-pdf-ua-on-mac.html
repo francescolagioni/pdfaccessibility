@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PAC per Mac? Alternative per controllare il PDF/UA su Mac</title>
-<meta name="description" content="PAC funziona solo su Windows. Un confronto corretto tra veraPDF, Adobe Acrobat Pro e PDF Accessibility Checker per controllare l'accessibilità PDF/UA su Mac, con dati di concordanza misurati.">
+<title>Come controllare il PDF/UA su Mac: le possibilità</title>
+<meta name="description" content="Controllare l’accessibilità PDF/UA su Mac: un confronto onesto tra veraPDF, editor PDF commerciali e PDF Accessibility Checker, con dati di concordanza misurati.">
 <meta name="color-scheme" content="light dark">
 <link rel="stylesheet" href="../style.css">
-<link rel="alternate" hreflang="en" href="../pac-alternative-mac.html">
-<link rel="alternate" hreflang="it" href="pac-alternative-mac.html">
-<link rel="alternate" hreflang="x-default" href="../pac-alternative-mac.html">
+<link rel="alternate" hreflang="en" href="../check-pdf-ua-on-mac.html">
+<link rel="alternate" hreflang="it" href="check-pdf-ua-on-mac.html">
+<link rel="alternate" hreflang="x-default" href="../check-pdf-ua-on-mac.html">
 </head>
 <body>
 <a class="skip" href="#main">Vai al contenuto principale</a>
@@ -23,7 +23,7 @@
 <li><a href="articles.html" aria-current="page">Articoli</a></li>
 <li><a href="support.html">Supporto</a></li>
 <li><a href="privacy.html">Privacy</a></li>
-<li class="lang"><a href="../pac-alternative-mac.html" hreflang="en" lang="en" aria-label="Read this page in English">English</a></li>
+<li class="lang"><a href="../check-pdf-ua-on-mac.html" hreflang="en" lang="en" aria-label="Read this page in English">English</a></li>
 </ul>
 </nav>
 </div>
@@ -31,21 +31,16 @@
 <main id="main" tabindex="-1">
 <div class="wrap">
 <article>
-<h1>PAC per Mac? Alternative per controllare il PDF/UA su Mac</h1>
-<p class="meta">Aggiornato a ottobre 2026.</p>
-<p class="lead">Se lavori su Mac e ti hanno chiesto di “controllare il PDF con PAC”, scoprirai presto che non esiste una versione per Mac. Ecco le alternative, con i loro punti di forza e i loro limiti.</p>
-
-<p class="note">Una nota sui nomi: questa app si chiama PDF Accessibility Checker, che è anche il significato della sigla PAC. Le due non hanno alcun legame. PAC è sviluppato da axes4 e dalla PDF/UA Foundation.</p>
+<h1>Come controllare il PDF/UA su Mac: le possibilità</h1>
+<p class="meta">Aggiornato a dicembre 2026.</p>
+<p class="lead">Se lavori su Mac e ti hanno chiesto di verificare che un PDF rispetti il PDF/UA, scoprirai che alcuni strumenti di controllo noti funzionano solo su Windows. Ecco le possibilità che funzionano su Mac, con i loro punti di forza e i loro limiti.</p>
 
 <h2>Gli strumenti</h2>
-<h3>PAC</h3>
-<p>PAC (PDF Accessibility Checker) di axes4 e della PDF/UA Foundation è gratuito e molto usato come riferimento per i controlli PDF/UA. Funziona solo su Windows. Su Mac serve una macchina virtuale Windows o un PC Windows.</p>
-
 <h3>veraPDF</h3>
 <p>veraPDF è open source e multipiattaforma; è scritto in Java e funziona su macOS. Verifica le regole controllabili automaticamente di PDF/UA-1 (e di PDF/A). I suoi messaggi sono tecnici – numeri di regola e nomi di oggetti PDF – e si adattano più a sviluppatori e specialisti che a chi scrive i documenti.</p>
 
-<h3>Adobe Acrobat Pro</h3>
-<p>Acrobat Pro, disponibile su Mac in abbonamento, ha un controllo di accessibilità e un insieme completo di strumenti di correzione per modificare tag, ordine di lettura e testo alternativo. È l’opzione più completa per correggere i documenti.</p>
+<h3>Editor PDF commerciali</h3>
+<p>Gli editor PDF commerciali completi, disponibili su Mac di solito in abbonamento, hanno un controllo di accessibilità e un insieme completo di strumenti di correzione per modificare tag, ordine di lettura e testo alternativo. Sono l’opzione più completa per correggere i documenti.</p>
 
 <h3>PDF Accessibility Checker (questa app)</h3>
 <p>Un’app nativa per Mac che funziona offline. Spiega i problemi in parole semplici e indica come correggerli nel programma di origine (Word, Pages, InDesign). Aggiunge una vista screen reader, verifiche manuali guidate e, nella versione Pro, alcune correzioni automatiche (lingua, titolo, riparazione XMP, rimozione di autore e metadati del documento).</p>
@@ -58,9 +53,8 @@
 <tr><th scope="col">Strumento</th><th scope="col">Funziona su Mac</th><th scope="col">Costo</th><th scope="col">Punti di forza</th><th scope="col">Limiti</th></tr>
 </thead>
 <tbody>
-<tr><th scope="row">PAC</th><td>No (solo Windows)</td><td>Gratuito</td><td>Riferimento molto diffuso; controlla molte condizioni</td><td>Richiede Windows</td></tr>
 <tr><th scope="row">veraPDF</th><td>Sì (Java)</td><td>Gratuito, open source</td><td>Copertura completa delle regole PDF/UA-1 controllabili automaticamente</td><td>Messaggi tecnici; nessuna correzione</td></tr>
-<tr><th scope="row">Acrobat Pro</th><td>Sì</td><td>Abbonamento</td><td>Controllo più strumenti di correzione completi</td><td>Costo; complessità</td></tr>
+<tr><th scope="row">Editor PDF commerciali</th><td>Sì</td><td>Abbonamento</td><td>Controllo più strumenti di correzione completi</td><td>Costo; complessità</td></tr>
 <tr><th scope="row">PDF Accessibility Checker</th><td>Sì (nativa)</td><td>Gratuita; Pro con acquisto una tantum</td><td>Linguaggio semplice, correzioni nel programma di origine, vista screen reader, verifiche manuali</td><td>Sottoinsieme delle regole automatiche; correzioni automatiche limitate</td></tr>
 </tbody>
 </table>
@@ -76,8 +70,8 @@
 <li>due erano problemi non visti dall’app: uno, pagine mancanti da un indice di struttura danneggiato, è stato poi corretto; l’altro è un singolo numero di pagina in un sommario, collegato in modo insolito.</li>
 </ul>
 
-<h2>Onestà sui limiti</h2>
-<p>PAC e Acrobat controllano più condizioni di questa app. Per esempio esaminano come le celle di intestazione delle tabelle sono associate alle celle di dati (sezione 7.5 di PDF/UA), che questa app non verifica completamente in modo automatico: ti chiede invece di controllare a mano le intestazioni delle tabelle. Se ti serve la copertura automatica più ampia, usa veraPDF o PAC insieme all’app.</p>
+<h2 id="limits">Onestà sui limiti</h2>
+<p>veraPDF e gli editor PDF commerciali controllano più condizioni di questa app. Per esempio esaminano come le celle di intestazione delle tabelle sono associate alle celle di dati (sezione 7.5 di PDF/UA), che questa app non verifica completamente in modo automatico: ti chiede invece di controllare a mano le intestazioni delle tabelle. Se ti serve la copertura automatica più ampia, usa veraPDF o un editor PDF commerciale insieme all’app.</p>
 <p>E nessuno di questi strumenti – questa app compresa – certifica la conformità legale. I controlli automatici trovano molti problemi, non tutti; serve sempre una verifica umana di testo alternativo, ordine di lettura e contrasto.</p>
 
 <h2>Come ti aiuta PDF Accessibility Checker</h2>

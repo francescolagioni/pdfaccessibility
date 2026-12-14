@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>How to check PDF accessibility on Mac</title>
-<meta name="description" content="Step by step: what makes a PDF accessible, how to check it on a Mac with PDF Accessibility Checker, how to read the results and how to fix common problems in Word, InDesign and Acrobat.">
+<meta name="description" content="Step by step: what makes a PDF accessible, how to check it on a Mac with PDF Accessibility Checker, how to read the results and how to fix common problems in Word and InDesign.">
 <meta name="color-scheme" content="light dark">
 <link rel="canonical" href="https://francescolagioni.github.io/pdfaccessibility/check-pdf-accessibility-mac.html">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="PDF Accessibility Checker">
 <meta property="og:title" content="How to check PDF accessibility on Mac">
-<meta property="og:description" content="Step by step: what makes a PDF accessible, how to check it on a Mac with PDF Accessibility Checker, how to read the results and how to fix common problems in Word, InDesign and Acrobat.">
+<meta property="og:description" content="Step by step: what makes a PDF accessible, how to check it on a Mac with PDF Accessibility Checker, how to read the results and how to fix common problems in Word and InDesign.">
 <meta property="og:url" content="https://francescolagioni.github.io/pdfaccessibility/check-pdf-accessibility-mac.html">
 <meta property="og:image" content="https://francescolagioni.github.io/pdfaccessibility/img/1-problems.png">
 <meta property="og:image:alt" content="The PDF Accessibility Checker window with a list of problems found in a PDF and a preview of the page.">
@@ -124,7 +124,7 @@
 <article>
 <h1>How to check PDF accessibility on Mac</h1>
 <p class="meta">Updated November 2026.</p>
-<p class="lead">A step-by-step guide to checking whether a PDF can be used by people who rely on a screen reader, magnification or other assistive technology, using a native Mac app, and to fixing the most common problems in Word, InDesign or Acrobat.</p>
+<p class="lead">A step-by-step guide to checking whether a PDF can be used by people who rely on a screen reader, magnification or other assistive technology, using a native Mac app, and to fixing the most common problems in Word or InDesign.</p>
 <p><a class="button" href="https://apps.apple.com/app/id6824969140?pt=129445099&amp;ct=web-howto&amp;mt=12">Download on the Mac App Store</a></p>
 
 <h2>What makes a PDF accessible</h2>
@@ -185,19 +185,19 @@
 </figure>
 
 <h2>Fixing the most common problems</h2>
-<p>Most problems are best fixed in the document the PDF came from, then exported again. The table gives the fix in Microsoft Word for Mac, Adobe InDesign and Adobe Acrobat Pro; menu names can differ slightly between versions.</p>
+<p>Most problems are best fixed in the document the PDF came from, then exported again. The table gives the fix in Microsoft Word for Mac and Adobe InDesign; menu names can differ slightly between versions.</p>
 <div class="table-wrap" tabindex="0" role="region" aria-label="Where to fix common PDF accessibility problems">
 <table>
 <caption>Where to fix common PDF accessibility problems</caption>
-<thead><tr><th scope="col">Problem</th><th scope="col">Word</th><th scope="col">InDesign</th><th scope="col">Acrobat Pro</th></tr></thead>
+<thead><tr><th scope="col">Problem</th><th scope="col">Word</th><th scope="col">InDesign</th></tr></thead>
 <tbody>
-<tr><th scope="row">No tags (untagged PDF)</th><td>File &gt; Save As, choose PDF, then “Best for electronic distribution and accessibility”. “Best for printing” and File &gt; Print &gt; Save as PDF produce untagged files.</td><td>In File &gt; Export &gt; Adobe PDF, turn on “Create Tagged PDF” and set the Articles panel for the reading order.</td><td>Use the accessibility tools to add tags automatically, then review them; export again from the source if you can.</td></tr>
-<tr><th scope="row">No document title, or the file name shown instead</th><td>Set File &gt; Properties &gt; Title before exporting.</td><td>Set File &gt; File Info &gt; Title, and in the export dialog choose Display Title: Document Title.</td><td>File &gt; Document Properties: set the title on Description, and “Show: Document Title” on Initial View.</td></tr>
-<tr><th scope="row">Missing or wrong language</th><td>Select all the text and set Tools &gt; Language, then export again. Word may declare the language of its interface: check the result.</td><td>Set the language in the paragraph styles (Advanced Character Formats) and in the export dialog.</td><td>File &gt; Document Properties &gt; Advanced: set the language.</td></tr>
-<tr><th scope="row">Image without alternative text</th><td>Right-click the image &gt; View Alt Text, write a description or tick “Mark as decorative”.</td><td>Object &gt; Object Export Options &gt; Alt Text, or mark the image as Artifact if it is decorative.</td><td>Use the accessibility tools to set alternate text for each figure.</td></tr>
-<tr><th scope="row">Headings out of order</th><td>Use Heading 1, Heading 2 and so on in order; do not pick a heading style for its look.</td><td>Map heading styles to H1, H2, H3 in order in Edit All Export Tags.</td><td>Change the tag type in the tags or reading order tools.</td></tr>
-<tr><th scope="row">Table without header cells</th><td>Select the first row, Table Properties &gt; Row &gt; “Repeat as header row at the top of each page”.</td><td>Table &gt; Convert Rows &gt; To Header.</td><td>Mark the header cells as TH in the table editor of the reading order tool.</td></tr>
-<tr><th scope="row">Font not embedded</th><td>Word &gt; Preferences &gt; Save &gt; “Embed fonts in the file”, then export again.</td><td>Use a PDF preset that embeds all fonts.</td><td>Export again from the source; embedding fonts after the fact is not reliable.</td></tr>
+<tr><th scope="row">No tags (untagged PDF)</th><td>File &gt; Save As, choose PDF, then “Best for electronic distribution and accessibility”. “Best for printing” and File &gt; Print &gt; Save as PDF produce untagged files.</td><td>In File &gt; Export &gt; Adobe PDF, turn on “Create Tagged PDF” and set the Articles panel for the reading order.</td></tr>
+<tr><th scope="row">No document title, or the file name shown instead</th><td>Set File &gt; Properties &gt; Title before exporting.</td><td>Set File &gt; File Info &gt; Title, and in the export dialog choose Display Title: Document Title.</td></tr>
+<tr><th scope="row">Missing or wrong language</th><td>Select all the text and set Tools &gt; Language, then export again. Word may declare the language of its interface: check the result.</td><td>Set the language in the paragraph styles (Advanced Character Formats) and in the export dialog.</td></tr>
+<tr><th scope="row">Image without alternative text</th><td>Right-click the image &gt; View Alt Text, write a description or tick “Mark as decorative”.</td><td>Object &gt; Object Export Options &gt; Alt Text, or mark the image as Artifact if it is decorative.</td></tr>
+<tr><th scope="row">Headings out of order</th><td>Use Heading 1, Heading 2 and so on in order; do not pick a heading style for its look.</td><td>Map heading styles to H1, H2, H3 in order in Edit All Export Tags.</td></tr>
+<tr><th scope="row">Table without header cells</th><td>Select the first row, Table Properties &gt; Row &gt; “Repeat as header row at the top of each page”.</td><td>Table &gt; Convert Rows &gt; To Header.</td></tr>
+<tr><th scope="row">Font not embedded</th><td>Word &gt; Preferences &gt; Save &gt; “Embed fonts in the file”, then export again.</td><td>Use a PDF preset that embeds all fonts.</td></tr>
 </tbody>
 </table>
 </div>
@@ -205,7 +205,7 @@
 
 <h2>Learn more</h2>
 <ul>
-<li><a href="pac-alternative-mac.html">PAC alternative for Mac: how the Mac options compare</a></li>
+<li><a href="check-pdf-ua-on-mac.html">How to check PDF/UA on a Mac: the options compared</a></li>
 <li><a href="european-accessibility-act-pdf-checklist.html">European Accessibility Act: PDF accessibility checklist</a></li>
 <li><a href="guide.html">The full guide to PDF Accessibility Checker</a></li>
 </ul>
@@ -217,7 +217,7 @@
 <footer class="site-footer">
 <div class="wrap">
 <p class="disclaimer">PDF Accessibility Checker helps you find the most common accessibility problems in PDF files and guides the checks that stay manual. It does not certify legal conformance with any law or standard.</p>
-<p><a href="pac-alternative-mac.html">PAC alternative for Mac</a> · <a href="check-pdf-accessibility-mac.html">How to check PDF accessibility on Mac</a> · <a href="european-accessibility-act-pdf-checklist.html">EAA PDF checklist</a></p>
+<p><a href="check-pdf-ua-on-mac.html">Check PDF/UA on a Mac</a> · <a href="check-pdf-accessibility-mac.html">How to check PDF accessibility on Mac</a> · <a href="european-accessibility-act-pdf-checklist.html">EAA PDF checklist</a></p>
 <p><a href="privacy.html">Privacy policy</a> · <a href="support.html">Support and FAQ</a></p>
 <p>© 2026 Corrado Lagioni.</p>
 </div>
