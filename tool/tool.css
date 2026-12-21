@@ -1,0 +1,35 @@
+/* Free browser check: one drop strip, three answers set large. Uses the site's variables. */
+.chk { margin: 8px 0 44px; max-width: 46rem; }
+.drop { position: relative; display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 14px; padding: 16px 18px;
+        background: var(--win); border: 1.5px dashed var(--line); border-radius: 10px; cursor: pointer; }
+.drop:hover, .drop.over { border-color: var(--link); }
+.drop.over { background: color-mix(in srgb, var(--link) 8%, var(--win)); }
+.drop:focus-within { outline: 3px solid var(--link); outline-offset: 2px; }
+.drop input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+.drop-btn { background: var(--sel); color: #fff; font-weight: 700; font-size: 15px; padding: 8px 14px; border-radius: 8px; }
+.drop-hint { font-size: 15px; color: var(--muted); }
+.drop-file { flex-basis: 100%; font-size: 14px; font-weight: 600; color: var(--ink); overflow-wrap: anywhere; }
+.drop-file:empty { display: none; }
+.drop.full { border-style: solid; border-color: var(--link); }
+.drop.bad { border-color: var(--error); }
+.drop.bad .drop-file { color: var(--error); }
+.chk-result:empty { display: none; }
+.chk-result { margin-top: 26px; outline: none; }
+/* The answer word carries the state; colour only repeats it. */
+.ans { display: grid; grid-template-columns: 132px minmax(0, 1fr); gap: 0 18px; align-items: start; padding: 14px 0 16px; border-top: 1px solid var(--line); }
+.ans:first-child { border-top: 2px solid var(--ink); }
+.ans-w { margin: 0; font-size: 52px; line-height: .95; font-weight: 800; letter-spacing: -.02em; color: var(--ink); max-width: none; }
+.ans-no .ans-w { color: var(--error); }
+.ans-k { max-width: none; margin: 2px 0 4px; font-size: 13px; line-height: 1.2; font-weight: 650; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); }
+.ans-d { margin: 0; font-size: 17px; color: var(--ink); max-width: none; overflow-wrap: anywhere; }
+.ans-x { margin: 6px 0 0; font-size: 15px; color: var(--muted); max-width: none; }
+.chk-only { margin: 4px 0 0; padding-top: 14px; border-top: 2px solid var(--ink); font-size: 16px; max-width: none; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.eyebrow { font-size: 13px; font-weight: 650; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); margin: 0 0 6px; }
+.langs { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 15px; }
+.langs span { font-weight: 650; color: var(--ink); }
+.small { font-size: 14px; }
+@media (max-width: 520px) {
+  .ans { grid-template-columns: 96px minmax(0, 1fr); gap: 0 12px; }
+  .ans-w { font-size: 38px; }
+}
