@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cómo comprobar el orden de lectura de un PDF</title>
+<meta name="description" content="Un PDF puede verse bien y leerse en el orden equivocado. Cómo comprobar el orden que sigue un lector de pantalla y cómo corregirlo en el documento de origen.">
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="../style.css">
+<link rel="canonical" href="https://francescolagioni.github.io/pdfaccessibility/es/check-pdf-reading-order.html">
+<link rel="alternate" hreflang="en" href="https://francescolagioni.github.io/pdfaccessibility/check-pdf-reading-order.html">
+<link rel="alternate" hreflang="it" href="https://francescolagioni.github.io/pdfaccessibility/it/check-pdf-reading-order.html">
+<link rel="alternate" hreflang="de" href="https://francescolagioni.github.io/pdfaccessibility/de/check-pdf-reading-order.html">
+<link rel="alternate" hreflang="fr" href="https://francescolagioni.github.io/pdfaccessibility/fr/check-pdf-reading-order.html">
+<link rel="alternate" hreflang="es" href="https://francescolagioni.github.io/pdfaccessibility/es/check-pdf-reading-order.html">
+<link rel="alternate" hreflang="x-default" href="https://francescolagioni.github.io/pdfaccessibility/check-pdf-reading-order.html">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"PDF Accessibility Checker","operatingSystem":"macOS 14 or later, iPadOS 17 or later","applicationCategory":"BusinessApplication","url":"https://apps.apple.com/app/id6824969140","inLanguage":"es","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"Corrado Lagioni"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"es","mainEntity":[{"@type":"Question","name":"¿Por qué mi PDF se lee en el orden equivocado si se ve bien?","acceptedAnswer":{"@type":"Answer","text":"Porque los lectores de pantalla siguen el orden de las etiquetas, no el diseño visual. Las columnas, los cuadros de texto y las barras laterales suelen etiquetarse en el orden en que se crearon."}},{"@type":"Question","name":"¿Se puede comprobar el orden de lectura automáticamente?","acceptedAnswer":{"@type":"Answer","text":"En parte. Un programa puede encontrar etiquetas que faltan y niveles de encabezado saltados, pero si el orden tiene sentido es una comprobación manual."}},{"@type":"Question","name":"¿Cambia la app el orden de lectura?","acceptedAnswer":{"@type":"Answer","text":"No. Lo muestra y explica dónde corregirlo en el documento original."}}]}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido principal</a>
+<header class="site-header">
+<div class="wrap header-inner">
+<a class="brand" href="../index.html">PDF Accessibility Checker</a>
+<nav aria-label="Principal">
+<ul>
+<li><a href="../index.html">Inicio</a></li>
+<li><a href="../guide.html">Guía</a></li>
+<li><a href="../articles.html">Artículos</a></li>
+<li><a href="../support.html">Soporte</a></li>
+<li><a href="../privacy.html">Privacidad</a></li>
+<li class="lang"><a href="../check-pdf-reading-order.html" hreflang="en" lang="en" aria-label="Read this page in English">English</a></li>
+</ul>
+</nav>
+</div>
+</header>
+<main id="main" tabindex="-1">
+<div class="wrap">
+<article>
+<h1>Cómo comprobar el orden de lectura de un PDF</h1>
+<p class="meta">Actualizado en diciembre de 2026.</p>
+<p class="lead">Un lector de pantalla no sigue el diseño que usted ve. Sigue el orden de las etiquetas. Dos columnas, una barra lateral, un cuadro de texto o una nota al pie pueden acabar en medio de una frase, y la página sigue viéndose perfecta.</p>
+
+<h2>Sin una app</h2>
+<ul>
+<li><strong>Escúchelo.</strong> Abra el PDF con un lector de pantalla, como VoiceOver en Mac e iPad, y siga el texto. Es la prueba más fiel y la más lenta.</li>
+<li><strong>Copiar y pegar.</strong> Seleccionar todo el texto y pegarlo en un editor de texto muestra el orden en que está almacenado. Es una pista rápida, pero en un PDF etiquetado los lectores de pantalla siguen las etiquetas, que pueden ser distintas.</li>
+<li><strong>Los editores de PDF comerciales</strong> muestran el árbol de etiquetas y un panel de orden, que puede leer y reorganizar.</li>
+</ul>
+<h2>Con PDF Accessibility Checker</h2>
+<ol>
+<li>Abra el PDF y vaya a la pestaña <strong>Lector de pantalla</strong>. Enumera el contenido en el orden de las etiquetas, tal como lo encuentra un lector de pantalla: encabezados con su nivel (<em>Encabezado de nivel 2</em>), listas con su longitud (<em>Lista, 4 elementos</em>), tablas con su tamaño (<em>Tabla, 6 filas</em>), imágenes con su descripción.</li>
+<li>Léalo de arriba abajo. Una barra lateral en medio de un párrafo, o un pie de página entre dos frases, se detecta fácilmente.</li>
+<li>Seleccione una línea y pulse <strong>Leer en voz alta</strong> para oírla desde ese punto, en el orden de las etiquetas.</li>
+<li>Busque en <strong>Problemas</strong> las incidencias relacionadas: <em>Se saltan niveles de encabezado</em> (un H1 seguido de un H3) o <em>Contenido sin etiquetar</em>, que un lector de pantalla puede omitir o leer fuera de lugar.</li>
+<li>En <strong>Comprobaciones manuales</strong>, ponga <em>El orden de lectura es lógico</em> en <em>Comprobado</em> o <em>Hay que corregir</em>. Mientras no responda, sigue en <em>Pendiente</em>: la app nunca lo marca como superado por sí sola, porque el orden es una cuestión de criterio.</li>
+</ol>
+<p>La pestaña dice <em>No hay etiquetas que leer</em> si el PDF no tiene etiquetas. Entonces el problema es previo: consulte <a href="fix-untagged-pdf.html">cómo corregir un PDF que no tiene etiquetas</a>.</p>
+<h2>Corríjalo en el documento de origen</h2>
+<ul>
+<li><strong>Word:</strong> mantenga el texto en el cuerpo del documento en lugar de en cuadros de texto flotantes, y use los estilos de encabezado integrados.</li>
+<li><strong>InDesign:</strong> fije el orden en el panel Articles y exporte con "Create Tagged PDF".</li>
+<li><strong>Pages:</strong> exporte con Accessibility en On y vuelva a revisar el resultado.</li>
+</ul>
+<p class="note">Los nombres de los menús de otros programas se indican en inglés; en su idioma pueden tener otro nombre.</p>
+
+<p><a class="button" href="https://apps.apple.com/app/id6824969140">PDF Accessibility Checker en el App Store</a></p>
+<p class="note">Descarga gratuita para Mac (macOS 14 o posterior) e iPad (iPadOS 17 o posterior). Pro es una compra única, sin suscripción, y la misma compra sirve en Mac y en iPad.</p>
+
+<h2>Preguntas y respuestas</h2>
+<h3>¿Por qué mi PDF se lee en el orden equivocado si se ve bien?</h3>
+<p>Porque los lectores de pantalla siguen el orden de las etiquetas, no el diseño visual. Las columnas, los cuadros de texto y las barras laterales suelen etiquetarse en el orden en que se crearon.</p>
+<h3>¿Se puede comprobar el orden de lectura automáticamente?</h3>
+<p>En parte. Un programa puede encontrar etiquetas que faltan y niveles de encabezado saltados, pero si el orden tiene sentido es una comprobación manual.</p>
+<h3>¿Cambia la app el orden de lectura?</h3>
+<p>No. Lo muestra y explica dónde corregirlo en el documento original.</p>
+</article>
+</div>
+</main>
+<footer class="site-footer">
+<div class="wrap">
+<p class="disclaimer">PDF Accessibility Checker le ayuda a comprobar la accesibilidad de los archivos PDF. No certifica el cumplimiento legal de ninguna ley ni norma.</p>
+<p>Más guías: <a href="pdf-accessibility-checker-ipad.html">Comprobar la accesibilidad de un PDF en iPad</a> · <a href="fix-untagged-pdf.html">Corregir un PDF sin etiquetas</a> · <a href="check-pdf-alt-text.html">Comprobar el texto alternativo de un PDF</a> · <a href="batch-check-pdf-accessibility.html">Comprobar muchos PDF a la vez</a></p>
+<p>Esta página en otros idiomas: <a href="../check-pdf-reading-order.html" hreflang="en" lang="en">English</a> · <a href="../it/check-pdf-reading-order.html" hreflang="it" lang="it">Italiano</a> · <a href="../de/check-pdf-reading-order.html" hreflang="de" lang="de">Deutsch</a> · <a href="../fr/check-pdf-reading-order.html" hreflang="fr" lang="fr">Français</a></p>
+<p><a href="../privacy.html">Política de privacidad</a> · <a href="../support.html">Soporte y preguntas frecuentes</a> · <a href="https://francescolagioni.github.io/pdfcompare/apps.html">Lagioni Apps: todas nuestras apps</a></p>
+<p>Microsoft Word, Google Docs, Pages, InDesign y otros nombres de productos son marcas de sus respectivos propietarios. Se citan aquí solo para describir cómo exportar PDF accesibles.</p>
+<p>© 2026 Corrado Lagioni.</p>
+</div>
+</footer>
+</body>
+</html>

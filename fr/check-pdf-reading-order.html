@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Comment vérifier l’ordre de lecture d’un PDF</title>
+<meta name="description" content="Un PDF peut sembler correct et être lu dans le mauvais ordre. Comment vérifier l’ordre suivi par un lecteur d’écran et le corriger dans le document source.">
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="../style.css">
+<link rel="canonical" href="https://francescolagioni.github.io/pdfaccessibility/fr/check-pdf-reading-order.html">
+<link rel="alternate" hreflang="en" href="https://francescolagioni.github.io/pdfaccessibility/check-pdf-reading-order.html">
+<link rel="alternate" hreflang="it" href="https://francescolagioni.github.io/pdfaccessibility/it/check-pdf-reading-order.html">
+<link rel="alternate" hreflang="de" href="https://francescolagioni.github.io/pdfaccessibility/de/check-pdf-reading-order.html">
+<link rel="alternate" hreflang="fr" href="https://francescolagioni.github.io/pdfaccessibility/fr/check-pdf-reading-order.html">
+<link rel="alternate" hreflang="es" href="https://francescolagioni.github.io/pdfaccessibility/es/check-pdf-reading-order.html">
+<link rel="alternate" hreflang="x-default" href="https://francescolagioni.github.io/pdfaccessibility/check-pdf-reading-order.html">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"PDF Accessibility Checker","operatingSystem":"macOS 14 or later, iPadOS 17 or later","applicationCategory":"BusinessApplication","url":"https://apps.apple.com/app/id6824969140","inLanguage":"fr","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"Corrado Lagioni"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"fr","mainEntity":[{"@type":"Question","name":"Pourquoi mon PDF est-il lu dans le mauvais ordre alors qu’il a l’air correct ?","acceptedAnswer":{"@type":"Answer","text":"Parce que les lecteurs d’écran suivent l’ordre des balises, pas la mise en page visuelle. Les colonnes, zones de texte et barres latérales sont souvent balisées dans l’ordre où elles ont été créées."}},{"@type":"Question","name":"L’ordre de lecture peut-il être vérifié automatiquement ?","acceptedAnswer":{"@type":"Answer","text":"En partie. Un logiciel peut repérer les balises manquantes et les niveaux de titre omis, mais savoir si l’ordre est cohérent est une vérification manuelle."}},{"@type":"Question","name":"L’app modifie-t-elle l’ordre de lecture ?","acceptedAnswer":{"@type":"Answer","text":"Non. Elle l’affiche et explique où le corriger dans le document d’origine."}}]}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu principal</a>
+<header class="site-header">
+<div class="wrap header-inner">
+<a class="brand" href="../index.html">PDF Accessibility Checker</a>
+<nav aria-label="Principal">
+<ul>
+<li><a href="../index.html">Accueil</a></li>
+<li><a href="../guide.html">Guide</a></li>
+<li><a href="../articles.html">Articles</a></li>
+<li><a href="../support.html">Assistance</a></li>
+<li><a href="../privacy.html">Confidentialité</a></li>
+<li class="lang"><a href="../check-pdf-reading-order.html" hreflang="en" lang="en" aria-label="Read this page in English">English</a></li>
+</ul>
+</nav>
+</div>
+</header>
+<main id="main" tabindex="-1">
+<div class="wrap">
+<article>
+<h1>Comment vérifier l’ordre de lecture d’un PDF</h1>
+<p class="meta">Mis à jour en décembre 2026.</p>
+<p class="lead">Un lecteur d’écran ne suit pas la mise en page que vous voyez. Il suit l’ordre des balises. Deux colonnes, une barre latérale, une zone de texte ou une note de bas de page peuvent se retrouver au milieu d’une phrase, alors que la page paraît parfaite.</p>
+
+<h2>Sans app</h2>
+<ul>
+<li><strong>Écoutez-le.</strong> Ouvrez le PDF avec un lecteur d’écran, comme VoiceOver sur Mac et iPad, et suivez. C’est le test le plus fiable et le plus lent.</li>
+<li><strong>Copier-coller.</strong> Sélectionner tout le texte et le coller dans un éditeur de texte montre l’ordre dans lequel le texte est stocké. C’est un indice rapide, mais dans un PDF balisé les lecteurs d’écran suivent les balises, qui peuvent différer.</li>
+<li><strong>Les éditeurs PDF commerciaux</strong> affichent l’arborescence des balises et un panneau d’ordre, que vous pouvez lire et réorganiser.</li>
+</ul>
+<h2>Avec PDF Accessibility Checker</h2>
+<ol>
+<li>Ouvrez le PDF et allez dans l’onglet <strong>Lecteur d’écran</strong>. Il liste le contenu dans l’ordre des balises, comme le rencontre un lecteur d’écran : les titres avec leur niveau (<em>Titre de niveau 2</em>), les listes avec leur longueur (<em>Liste, 4 éléments</em>), les tableaux avec leur taille (<em>Tableau, 6 lignes</em>), les images avec leur description.</li>
+<li>Lisez-le de haut en bas. Une barre latérale au milieu d’un paragraphe, ou un pied de page entre deux phrases, se repère facilement.</li>
+<li>Sélectionnez une ligne et appuyez sur <strong>Lire à voix haute</strong> pour l’entendre à partir de ce point, dans l’ordre des balises.</li>
+<li>Cherchez dans <strong>Problèmes</strong> les points liés : <em>Des niveaux de titre sont omis</em> (un H1 suivi d’un H3), ou <em>Contenu non balisé</em> qu’un lecteur d’écran peut ignorer ou lire au mauvais endroit.</li>
+<li>Dans <strong>Vérifications manuelles</strong>, réglez <em>L’ordre de lecture est logique</em> sur <em>Vérifié</em> ou <em>À corriger</em>. Tant que vous ne répondez pas, il reste sur <em>À faire</em> : l’app ne le marque jamais comme réussi toute seule, car l’ordre est une question de jugement.</li>
+</ol>
+<p>L’onglet affiche <em>Il n’y a aucune balise à lire</em> si le PDF n’a pas de balises. Ce problème passe alors en premier : voir <a href="fix-untagged-pdf.html">comment corriger un PDF sans balises</a>.</p>
+<h2>Corriger dans le document source</h2>
+<ul>
+<li><strong>Word :</strong> gardez le texte dans le corps du document plutôt que dans des zones de texte flottantes, et utilisez les styles de titre intégrés.</li>
+<li><strong>InDesign :</strong> définissez l’ordre dans le panneau Articles et exportez avec « Create Tagged PDF ».</li>
+<li><strong>Pages :</strong> exportez avec Accessibility réglé sur On, puis vérifiez à nouveau le résultat.</li>
+</ul>
+<p class="note">Les noms des menus et des options des autres programmes sont donnés en anglais ; dans votre langue, ils peuvent porter un autre nom.</p>
+
+<p><a class="button" href="https://apps.apple.com/app/id6824969140">PDF Accessibility Checker sur l’App Store</a></p>
+<p class="note">Téléchargement gratuit pour Mac (macOS 14 ou ultérieur) et iPad (iPadOS 17 ou ultérieur). Pro est un achat unique, sans abonnement, et le même achat fonctionne sur Mac et sur iPad.</p>
+
+<h2>Questions et réponses</h2>
+<h3>Pourquoi mon PDF est-il lu dans le mauvais ordre alors qu’il a l’air correct ?</h3>
+<p>Parce que les lecteurs d’écran suivent l’ordre des balises, pas la mise en page visuelle. Les colonnes, zones de texte et barres latérales sont souvent balisées dans l’ordre où elles ont été créées.</p>
+<h3>L’ordre de lecture peut-il être vérifié automatiquement ?</h3>
+<p>En partie. Un logiciel peut repérer les balises manquantes et les niveaux de titre omis, mais savoir si l’ordre est cohérent est une vérification manuelle.</p>
+<h3>L’app modifie-t-elle l’ordre de lecture ?</h3>
+<p>Non. Elle l’affiche et explique où le corriger dans le document d’origine.</p>
+</article>
+</div>
+</main>
+<footer class="site-footer">
+<div class="wrap">
+<p class="disclaimer">PDF Accessibility Checker vous aide à vérifier l’accessibilité des fichiers PDF. Il ne certifie pas la conformité légale à une loi ou à une norme.</p>
+<p>Autres guides: <a href="pdf-accessibility-checker-ipad.html">Vérifier l’accessibilité d’un PDF sur iPad</a> · <a href="fix-untagged-pdf.html">Corriger un PDF sans balises</a> · <a href="check-pdf-alt-text.html">Vérifier le texte alternatif d’un PDF</a> · <a href="batch-check-pdf-accessibility.html">Vérifier plusieurs PDF à la fois</a></p>
+<p>Cette page dans d’autres langues: <a href="../check-pdf-reading-order.html" hreflang="en" lang="en">English</a> · <a href="../it/check-pdf-reading-order.html" hreflang="it" lang="it">Italiano</a> · <a href="../de/check-pdf-reading-order.html" hreflang="de" lang="de">Deutsch</a> · <a href="../es/check-pdf-reading-order.html" hreflang="es" lang="es">Español</a></p>
+<p><a href="../privacy.html">Politique de confidentialité</a> · <a href="../support.html">Assistance et FAQ</a> · <a href="https://francescolagioni.github.io/pdfcompare/apps.html">Lagioni Apps : toutes nos apps</a></p>
+<p>Microsoft Word, Google Docs, Pages, InDesign et les autres noms de produits sont des marques de leurs propriétaires respectifs. Ils sont cités ici uniquement pour décrire comment exporter des PDF accessibles.</p>
+<p>© 2026 Corrado Lagioni.</p>
+</div>
+</footer>
+</body>
+</html>

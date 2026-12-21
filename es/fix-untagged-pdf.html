@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Este PDF no tiene etiquetas: cómo corregirlo</title>
+<meta name="description" content="Por qué un PDF queda sin etiquetas y cómo corregirlo: expórtelo de nuevo con etiquetas desde Word, Pages, InDesign o Google Docs, o aplique OCR a un escaneo.">
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="../style.css">
+<link rel="canonical" href="https://francescolagioni.github.io/pdfaccessibility/es/fix-untagged-pdf.html">
+<link rel="alternate" hreflang="en" href="https://francescolagioni.github.io/pdfaccessibility/fix-untagged-pdf.html">
+<link rel="alternate" hreflang="it" href="https://francescolagioni.github.io/pdfaccessibility/it/fix-untagged-pdf.html">
+<link rel="alternate" hreflang="de" href="https://francescolagioni.github.io/pdfaccessibility/de/fix-untagged-pdf.html">
+<link rel="alternate" hreflang="fr" href="https://francescolagioni.github.io/pdfaccessibility/fr/fix-untagged-pdf.html">
+<link rel="alternate" hreflang="es" href="https://francescolagioni.github.io/pdfaccessibility/es/fix-untagged-pdf.html">
+<link rel="alternate" hreflang="x-default" href="https://francescolagioni.github.io/pdfaccessibility/fix-untagged-pdf.html">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"PDF Accessibility Checker","operatingSystem":"macOS 14 or later, iPadOS 17 or later","applicationCategory":"BusinessApplication","url":"https://apps.apple.com/app/id6824969140","inLanguage":"es","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"Corrado Lagioni"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"es","mainEntity":[{"@type":"Question","name":"¿Es accesible un PDF sin etiquetas?","acceptedAnswer":{"@type":"Answer","text":"No para quienes usan un lector de pantalla. Sin etiquetas no hay encabezados a los que saltar, ni orden de lectura, ni descripciones de las imágenes. PDF/UA exige un PDF etiquetado."}},{"@type":"Question","name":"¿Guardar como PDF en un Mac crea un PDF etiquetado?","acceptedAnswer":{"@type":"Answer","text":"File > Print > Save as PDF no escribe etiquetas. Use el comando de exportación del programa que creó el documento, con su opción de accesibilidad activada."}},{"@type":"Question","name":"¿Puede PDF Accessibility Checker añadir las etiquetas que faltan?","acceptedAnswer":{"@type":"Answer","text":"No. Las detecta y le explica cómo exportar de nuevo el documento con etiquetas. Sus correcciones se limitan al idioma, el título y los metadatos."}}]}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido principal</a>
+<header class="site-header">
+<div class="wrap header-inner">
+<a class="brand" href="../index.html">PDF Accessibility Checker</a>
+<nav aria-label="Principal">
+<ul>
+<li><a href="../index.html">Inicio</a></li>
+<li><a href="../guide.html">Guía</a></li>
+<li><a href="../articles.html">Artículos</a></li>
+<li><a href="../support.html">Soporte</a></li>
+<li><a href="../privacy.html">Privacidad</a></li>
+<li class="lang"><a href="../fix-untagged-pdf.html" hreflang="en" lang="en" aria-label="Read this page in English">English</a></li>
+</ul>
+</nav>
+</div>
+</header>
+<main id="main" tabindex="-1">
+<div class="wrap">
+<article>
+<h1>Cómo corregir un PDF que no tiene etiquetas</h1>
+<p class="meta">Actualizado en diciembre de 2026.</p>
+<p class="lead">Las etiquetas son la estructura oculta de un PDF: encabezados, párrafos, listas, tablas e imágenes con sus descripciones. Un lector de pantalla las sigue. Sin etiquetas solo puede adivinar el orden a partir del diseño, y las imágenes no dicen nada. La solución fiable casi siempre está en el programa que creó el PDF, no en el PDF.</p>
+
+<h2>Cómo saber si un PDF tiene etiquetas</h2>
+<p>Un editor de PDF comercial muestra el árbol de etiquetas en un panel propio; si el panel está vacío, no hay etiquetas. PDF Accessibility Checker lo dice con palabras claras: la pestaña <strong>Problemas</strong> indica que el documento no tiene etiquetas, y la pestaña <strong>Lector de pantalla</strong> dice <em>No hay etiquetas que leer</em>. Un PDF también puede estar etiquetado solo en parte: entonces la app indica <em>Contenido sin etiquetar</em>, es decir, texto o gráficos que no están etiquetados ni marcados como decorativos.</p>
+<h2>Por qué ocurre</h2>
+<ul>
+<li>El PDF se creó con File &gt; Print &gt; Save as PDF. Imprimir en PDF nunca escribe etiquetas.</li>
+<li>En Word, el PDF se guardó con "Best for printing".</li>
+<li>El documento es un escaneo: las páginas son imágenes y no hay texto que etiquetar.</li>
+<li>El programa que lo exportó no escribe etiquetas, o la opción estaba desactivada.</li>
+</ul>
+<h2>Expórtelo de nuevo, con etiquetas</h2>
+<h3>Word en Mac</h3>
+<p>File &gt; Save As, elija PDF, seleccione "Best for electronic distribution and accessibility" y después Export.</p>
+<h3>Word en Windows</h3>
+<p>Guarde como PDF y, en Options, deje marcada la casilla "Document structure tags for accessibility". No use File &gt; Print.</p>
+<h3>Pages</h3>
+<p>File &gt; Export To &gt; PDF, abra Advanced Options y ponga Accessibility en On. Revise el resultado: Pages puede dejar algún contenido sin etiquetar, y puede que no establezca el título ni el idioma del documento.</p>
+<h3>InDesign</h3>
+<p>File &gt; Export &gt; Adobe PDF (Interactive o Print), active "Create Tagged PDF" y use el panel Articles para fijar el orden de lectura.</p>
+<h3>Google Docs</h3>
+<p>La descarga en PDF no siempre conserva las etiquetas. Descargue el documento como .docx y guarde el PDF desde Word.</p>
+<h3>Escaneos</h3>
+<p>Aplique primero el reconocimiento de texto (OCR) y después etiquete el resultado. Mejor aún, vuelva a exportar desde el documento original si lo tiene.</p>
+<h2>¿Se pueden añadir etiquetas al PDF después?</h2>
+<p>Sí, con las herramientas de etiquetado de un editor de PDF comercial, pero es un trabajo lento en cada página y cada cambio hay que revisarlo a mano. Si existe el documento de origen, exportarlo de nuevo es más rápido y da un mejor resultado.</p>
+<h2>Qué hace y qué no hace PDF Accessibility Checker</h2>
+<p>Encuentra las etiquetas que faltan o están incompletas, muestra las páginas afectadas y explica cómo corregirlas en el programa original. No añade etiquetas. Sus correcciones automáticas (Pro) cubren el idioma, el título y los metadatos, y se guardan como un archivo nuevo. El original no se modifica.</p>
+<p class="note">Los nombres de los menús de otros programas se indican en inglés; en su idioma pueden tener otro nombre.</p>
+
+<p><a class="button" href="https://apps.apple.com/app/id6824969140">PDF Accessibility Checker en el App Store</a></p>
+<p class="note">Descarga gratuita para Mac (macOS 14 o posterior) e iPad (iPadOS 17 o posterior). Pro es una compra única, sin suscripción, y la misma compra sirve en Mac y en iPad.</p>
+
+<h2>Preguntas y respuestas</h2>
+<h3>¿Es accesible un PDF sin etiquetas?</h3>
+<p>No para quienes usan un lector de pantalla. Sin etiquetas no hay encabezados a los que saltar, ni orden de lectura, ni descripciones de las imágenes. PDF/UA exige un PDF etiquetado.</p>
+<h3>¿Guardar como PDF en un Mac crea un PDF etiquetado?</h3>
+<p>File &gt; Print &gt; Save as PDF no escribe etiquetas. Use el comando de exportación del programa que creó el documento, con su opción de accesibilidad activada.</p>
+<h3>¿Puede PDF Accessibility Checker añadir las etiquetas que faltan?</h3>
+<p>No. Las detecta y le explica cómo exportar de nuevo el documento con etiquetas. Sus correcciones se limitan al idioma, el título y los metadatos.</p>
+</article>
+</div>
+</main>
+<footer class="site-footer">
+<div class="wrap">
+<p class="disclaimer">PDF Accessibility Checker le ayuda a comprobar la accesibilidad de los archivos PDF. No certifica el cumplimiento legal de ninguna ley ni norma.</p>
+<p>Más guías: <a href="pdf-accessibility-checker-ipad.html">Comprobar la accesibilidad de un PDF en iPad</a> · <a href="check-pdf-alt-text.html">Comprobar el texto alternativo de un PDF</a> · <a href="check-pdf-reading-order.html">Comprobar el orden de lectura de un PDF</a> · <a href="batch-check-pdf-accessibility.html">Comprobar muchos PDF a la vez</a></p>
+<p>Esta página en otros idiomas: <a href="../fix-untagged-pdf.html" hreflang="en" lang="en">English</a> · <a href="../it/fix-untagged-pdf.html" hreflang="it" lang="it">Italiano</a> · <a href="../de/fix-untagged-pdf.html" hreflang="de" lang="de">Deutsch</a> · <a href="../fr/fix-untagged-pdf.html" hreflang="fr" lang="fr">Français</a></p>
+<p><a href="../privacy.html">Política de privacidad</a> · <a href="../support.html">Soporte y preguntas frecuentes</a> · <a href="https://francescolagioni.github.io/pdfcompare/apps.html">Lagioni Apps: todas nuestras apps</a></p>
+<p>Microsoft Word, Google Docs, Pages, InDesign y otros nombres de productos son marcas de sus respectivos propietarios. Se citan aquí solo para describir cómo exportar PDF accesibles.</p>
+<p>© 2026 Corrado Lagioni.</p>
+</div>
+</footer>
+</body>
+</html>

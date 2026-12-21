@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Come controllare il testo alternativo in un PDF</title>
+<meta name="description" content="Trova le immagini di un PDF senza testo alternativo, leggi quello che c'è e aggiungi o correggi il testo alternativo in Word, Pages o InDesign.">
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="../style.css">
+<link rel="canonical" href="https://francescolagioni.github.io/pdfaccessibility/it/check-pdf-alt-text.html">
+<link rel="alternate" hreflang="en" href="https://francescolagioni.github.io/pdfaccessibility/check-pdf-alt-text.html">
+<link rel="alternate" hreflang="it" href="https://francescolagioni.github.io/pdfaccessibility/it/check-pdf-alt-text.html">
+<link rel="alternate" hreflang="de" href="https://francescolagioni.github.io/pdfaccessibility/de/check-pdf-alt-text.html">
+<link rel="alternate" hreflang="fr" href="https://francescolagioni.github.io/pdfaccessibility/fr/check-pdf-alt-text.html">
+<link rel="alternate" hreflang="es" href="https://francescolagioni.github.io/pdfaccessibility/es/check-pdf-alt-text.html">
+<link rel="alternate" hreflang="x-default" href="https://francescolagioni.github.io/pdfaccessibility/check-pdf-alt-text.html">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"PDF Accessibility Checker","operatingSystem":"macOS 14 or later, iPadOS 17 or later","applicationCategory":"BusinessApplication","url":"https://apps.apple.com/app/id6824969140","inLanguage":"it","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"Corrado Lagioni"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"it","mainEntity":[{"@type":"Question","name":"Un software può dire se il testo alternativo è buono?","acceptedAnswer":{"@type":"Answer","text":"No. Può dire se il testo alternativo c'è e segnala i testi che sembrano nomi di file, sono troppo generici o si ripetono. Se un testo descrive bene l'immagine lo decide una persona, in Verifiche manuali."}},{"@type":"Question","name":"Le immagini decorative hanno bisogno del testo alternativo?","acceptedAnswer":{"@type":"Answer","text":"No. Vanno contrassegnate come decorative (artifact), così il lettore di schermo le salta."}},{"@type":"Question","name":"Posso aggiungere il testo alternativo direttamente al PDF con questa app?","acceptedAnswer":{"@type":"Answer","text":"No. Il testo alternativo si aggiunge nel documento originale, poi si esporta di nuovo il PDF. L'app mostra quali immagini ne hanno bisogno."}}]}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Vai al contenuto principale</a>
+<header class="site-header">
+<div class="wrap header-inner">
+<a class="brand" href="index.html">PDF Accessibility Checker</a>
+<nav aria-label="Principale">
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="guide.html">Guida</a></li>
+<li><a href="articles.html">Articoli</a></li>
+<li><a href="support.html">Assistenza</a></li>
+<li><a href="privacy.html">Privacy</a></li>
+<li class="lang"><a href="../check-pdf-alt-text.html" hreflang="en" lang="en" aria-label="Read this page in English">English</a></li>
+</ul>
+</nav>
+</div>
+</header>
+<main id="main" tabindex="-1">
+<div class="wrap">
+<article>
+<h1>Come controllare il testo alternativo delle immagini in un PDF</h1>
+<p class="meta">Aggiornato a dicembre 2026.</p>
+<p class="lead">Le domande sono due. Ogni immagine ha un testo alternativo? Il software risponde in pochi secondi. Il testo dice qualcosa di utile? Solo una persona può rispondere. Un grafico descritto come "image1.png" supera il primo controllo e fallisce il secondo.</p>
+
+<h2>Dove sta il testo alternativo in un PDF</h2>
+<p>In un PDF con i tag ogni immagine è un tag Figure e il suo testo alternativo è memorizzato insieme al tag. Se il PDF non ha tag, le immagini non possono avere nessun testo alternativo: comincia dalla <a href="fix-untagged-pdf.html">correzione dei tag mancanti</a>.</p>
+<h2>Senza un'app</h2>
+<p>Un editor PDF commerciale mostra il testo alternativo nelle proprietà di ogni tag Figure, un'immagine alla volta. veraPDF, gratuito e open source, segnala i tag Figure senza testo alternativo come errore PDF/UA, con termini tecnici. Un lettore di schermo ti fa sentire cosa dice ogni immagine, ma in un documento lungo ci vuole tempo.</p>
+<h2>Con PDF Accessibility Checker</h2>
+<ol>
+<li>Apri il PDF. In <strong>Problemi</strong>, <em>Immagine senza testo alternativo</em> elenca le immagini che non hanno nulla da dire e le pagine in cui si trovano.</li>
+<li>Vai in <strong>Verifiche manuali</strong>. Sotto <em>Il testo alternativo descrive ogni immagine</em> l'app mostra le immagini una alla volta (<em>Immagine 3 di 12</em>, con la pagina), ciascuna con un'anteprima e il suo testo alternativo, oppure <em>Nessuno</em>. Spostati con <strong>Immagine precedente</strong> e <strong>Immagine successiva</strong>; su Mac anche con Comando e freccia sinistra o destra.</li>
+<li>Alcuni testi hanno un avviso: <em>Sembra un nome di file</em> ("image1.png", "DSC_0042"), <em>Troppo generico per descrivere qualcosa</em> ("image", "photo"), <em>Lo stesso testo è usato per più immagini</em>.</li>
+<li>Per ogni immagine scegli <em>Descrive l'immagine</em>, <em>Da riscrivere</em> o <em>Decorativa</em>. Quando ogni immagine ha una risposta, la verifica diventa <em>Controllato</em>, oppure <em>Da correggere</em> se almeno una risposta non è <em>Descrive l'immagine</em>.</li>
+<li>La scheda <strong>Screen reader</strong> mostra dove cade ogni descrizione nell'ordine di lettura. Un'immagine senza descrizione compare come <em>Immagine, nessun testo alternativo</em>.</li>
+</ol>
+<h2>Come è fatta una descrizione utile</h2>
+<p>Descrivi ciò che l'immagine dice al lettore, non che aspetto ha. Per un grafico: "Grafico a barre: le vendite sono cresciute ogni trimestre, da 2,1 a 3,4 milioni." invece di "Grafico". Per un logo o una linea decorativa: nessun testo, contrassegnali come decorativi, così il lettore di schermo li salta.</p>
+<h2>Aggiungi o correggi il testo alternativo nel documento originale</h2>
+<ul>
+<li><strong>Word:</strong> clic con il tasto destro sull'immagine &gt; View Alt Text, scrivi una descrizione oppure spunta "Mark as decorative".</li>
+<li><strong>Pages:</strong> Format &gt; Image &gt; Description. Controlla il PDF esportato: Pages potrebbe non taggare ancora l'immagine.</li>
+<li><strong>InDesign:</strong> Object &gt; Object Export Options &gt; Alt Text, oppure contrassegna l'immagine come Artifact se è decorativa.</li>
+</ul>
+<p>Poi esporta di nuovo il PDF e controllalo ancora una volta.</p>
+<p class="note">I nomi dei menu degli altri programmi sono indicati in inglese; nella tua lingua possono avere un nome diverso.</p>
+
+<p><a class="button" href="https://apps.apple.com/app/id6824969140">PDF Accessibility Checker su App Store</a></p>
+<p class="note">Download gratuito per Mac (macOS 14 o successivo) e iPad (iPadOS 17 o successivo). Pro è un acquisto una tantum, senza abbonamento, e lo stesso acquisto vale su Mac e iPad.</p>
+
+<h2>Domande e risposte</h2>
+<h3>Un software può dire se il testo alternativo è buono?</h3>
+<p>No. Può dire se il testo alternativo c'è e segnala i testi che sembrano nomi di file, sono troppo generici o si ripetono. Se un testo descrive bene l'immagine lo decide una persona, in Verifiche manuali.</p>
+<h3>Le immagini decorative hanno bisogno del testo alternativo?</h3>
+<p>No. Vanno contrassegnate come decorative (artifact), così il lettore di schermo le salta.</p>
+<h3>Posso aggiungere il testo alternativo direttamente al PDF con questa app?</h3>
+<p>No. Il testo alternativo si aggiunge nel documento originale, poi si esporta di nuovo il PDF. L'app mostra quali immagini ne hanno bisogno.</p>
+</article>
+</div>
+</main>
+<footer class="site-footer">
+<div class="wrap">
+<p class="disclaimer">PDF Accessibility Checker aiuta a controllare l'accessibilità dei file PDF. Non certifica la conformità legale a nessuna norma o standard.</p>
+<p>Altre guide: <a href="pdf-accessibility-checker-ipad.html">Controllare l'accessibilità dei PDF su iPad</a> · <a href="fix-untagged-pdf.html">Correggere un PDF senza tag</a> · <a href="check-pdf-reading-order.html">Controllare l'ordine di lettura di un PDF</a> · <a href="batch-check-pdf-accessibility.html">Controllare molti PDF insieme</a></p>
+<p>Questa pagina in altre lingue: <a href="../check-pdf-alt-text.html" hreflang="en" lang="en">English</a> · <a href="../de/check-pdf-alt-text.html" hreflang="de" lang="de">Deutsch</a> · <a href="../fr/check-pdf-alt-text.html" hreflang="fr" lang="fr">Français</a> · <a href="../es/check-pdf-alt-text.html" hreflang="es" lang="es">Español</a></p>
+<p><a href="privacy.html">Informativa sulla privacy</a> · <a href="support.html">Assistenza e FAQ</a> · <a href="https://francescolagioni.github.io/pdfcompare/apps.html">Lagioni Apps: tutte le nostre app</a></p>
+<p>Microsoft Word, Google Docs, Pages, InDesign e altri nomi di prodotti sono marchi dei rispettivi proprietari. Sono citati qui solo per descrivere come esportare PDF accessibili.</p>
+<p>© 2026 Corrado Lagioni.</p>
+</div>
+</footer>
+</body>
+</html>

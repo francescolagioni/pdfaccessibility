@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to check the reading order of a PDF</title>
+<meta name="description" content="A PDF can look right and still be read in the wrong order. How to check the order a screen reader follows, and how to fix it in the source document.">
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="style.css">
+<link rel="canonical" href="https://francescolagioni.github.io/pdfaccessibility/check-pdf-reading-order.html">
+<link rel="alternate" hreflang="en" href="https://francescolagioni.github.io/pdfaccessibility/check-pdf-reading-order.html">
+<link rel="alternate" hreflang="it" href="https://francescolagioni.github.io/pdfaccessibility/it/check-pdf-reading-order.html">
+<link rel="alternate" hreflang="de" href="https://francescolagioni.github.io/pdfaccessibility/de/check-pdf-reading-order.html">
+<link rel="alternate" hreflang="fr" href="https://francescolagioni.github.io/pdfaccessibility/fr/check-pdf-reading-order.html">
+<link rel="alternate" hreflang="es" href="https://francescolagioni.github.io/pdfaccessibility/es/check-pdf-reading-order.html">
+<link rel="alternate" hreflang="x-default" href="https://francescolagioni.github.io/pdfaccessibility/check-pdf-reading-order.html">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"PDF Accessibility Checker","operatingSystem":"macOS 14 or later, iPadOS 17 or later","applicationCategory":"BusinessApplication","url":"https://apps.apple.com/app/id6824969140","inLanguage":"en","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"Corrado Lagioni"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"en","mainEntity":[{"@type":"Question","name":"Why does my PDF read in the wrong order when it looks fine?","acceptedAnswer":{"@type":"Answer","text":"Because screen readers follow the tag order, not the visual layout. Columns, text boxes and sidebars are often tagged in the order they were created."}},{"@type":"Question","name":"Can the reading order be checked automatically?","acceptedAnswer":{"@type":"Answer","text":"Partly. Software can find missing tags and skipped heading levels, but whether the order makes sense is a manual check."}},{"@type":"Question","name":"Does the app change the reading order?","acceptedAnswer":{"@type":"Answer","text":"No. It shows it and explains where to fix it in the original document."}}]}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="site-header">
+<div class="wrap header-inner">
+<a class="brand" href="index.html">PDF Accessibility Checker</a>
+<nav aria-label="Main">
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="guide.html">Guide</a></li>
+<li><a href="articles.html">Articles</a></li>
+<li><a href="support.html">Support</a></li>
+<li><a href="privacy.html">Privacy</a></li>
+<li class="lang"><a href="it/check-pdf-reading-order.html" hreflang="it" lang="it" aria-label="Leggi questa pagina in italiano">Italiano</a></li>
+</ul>
+</nav>
+</div>
+</header>
+<main id="main" tabindex="-1">
+<div class="wrap">
+<article>
+<h1>How to check the reading order of a PDF</h1>
+<p class="meta">Updated December 2026.</p>
+<p class="lead">A screen reader does not follow the layout you see. It follows the order of the tags. Two columns, a sidebar, a text box or a footnote can end up in the middle of a sentence, and the page still looks perfect.</p>
+
+<h2>Without an app</h2>
+<ul>
+<li><strong>Listen to it.</strong> Open the PDF with a screen reader, such as VoiceOver on Mac and iPad, and follow along. It is the most honest test and the slowest one.</li>
+<li><strong>Copy and paste.</strong> Selecting all the text and pasting it into a text editor shows the order in which the text is stored. It is a quick hint, but in a tagged PDF screen readers follow the tags, which can differ.</li>
+<li><strong>Commercial PDF editors</strong> show the tag tree and an order panel, which you can read and rearrange.</li>
+</ul>
+<h2>With PDF Accessibility Checker</h2>
+<ol>
+<li>Open the PDF and go to the <strong>Screen Reader</strong> tab. It lists the content in tag order, the way a screen reader meets it: headings with their level (<em>Heading level 2</em>), lists with their length (<em>List, 4 items</em>), tables with their size (<em>Table, 6 rows</em>), images with their description.</li>
+<li>Read it from top to bottom. A sidebar in the middle of a paragraph, or a footer between two sentences, is easy to spot.</li>
+<li>Select a line and press <strong>Read Aloud</strong> to hear it from that point, in tag order.</li>
+<li>Look in <strong>Problems</strong> for related issues: <em>Heading levels are skipped</em> (an H1 followed by an H3), or <em>Untagged content</em> that a screen reader may skip or read out of place.</li>
+<li>In <strong>Manual Checks</strong>, set <em>Reading order is logical</em> to <em>Checked</em> or <em>Needs fixing</em>. Until you answer, it stays <em>To do</em>: the app never marks it as passed on its own, because order is a judgement.</li>
+</ol>
+<p>The tab says <em>There are no tags to read</em> if the PDF has no tags. Then the problem comes first: see <a href="fix-untagged-pdf.html">how to fix a PDF that has no tags</a>.</p>
+<h2>Fix it in the source document</h2>
+<ul>
+<li><strong>Word:</strong> keep the text in the body of the document rather than in floating text boxes, and use the built-in heading styles.</li>
+<li><strong>InDesign:</strong> set the order in the Articles panel and export with "Create Tagged PDF".</li>
+<li><strong>Pages:</strong> export with Accessibility set to On, then check the result again.</li>
+</ul>
+
+<p><a class="button" href="https://apps.apple.com/app/id6824969140">PDF Accessibility Checker on the App Store</a></p>
+<p class="note">Free to download for Mac (macOS 14 or later) and iPad (iPadOS 17 or later). Pro is a one-time purchase, no subscription, and the same purchase works on Mac and iPad.</p>
+
+<h2>Questions and answers</h2>
+<h3>Why does my PDF read in the wrong order when it looks fine?</h3>
+<p>Because screen readers follow the tag order, not the visual layout. Columns, text boxes and sidebars are often tagged in the order they were created.</p>
+<h3>Can the reading order be checked automatically?</h3>
+<p>Partly. Software can find missing tags and skipped heading levels, but whether the order makes sense is a manual check.</p>
+<h3>Does the app change the reading order?</h3>
+<p>No. It shows it and explains where to fix it in the original document.</p>
+</article>
+</div>
+</main>
+<footer class="site-footer">
+<div class="wrap">
+<p class="disclaimer">PDF Accessibility Checker helps you check the accessibility of PDF files. It does not certify legal conformance with any law or standard.</p>
+<p>More guides: <a href="pdf-accessibility-checker-ipad.html">Check PDF accessibility on iPad</a> · <a href="fix-untagged-pdf.html">Fix a PDF that has no tags</a> · <a href="check-pdf-alt-text.html">Check alt text in a PDF</a> · <a href="batch-check-pdf-accessibility.html">Check many PDFs at once</a></p>
+<p>This page in other languages: <a href="it/check-pdf-reading-order.html" hreflang="it" lang="it">Italiano</a> · <a href="de/check-pdf-reading-order.html" hreflang="de" lang="de">Deutsch</a> · <a href="fr/check-pdf-reading-order.html" hreflang="fr" lang="fr">Français</a> · <a href="es/check-pdf-reading-order.html" hreflang="es" lang="es">Español</a></p>
+<p><a href="privacy.html">Privacy policy</a> · <a href="support.html">Support and FAQ</a> · <a href="https://francescolagioni.github.io/pdfcompare/apps.html">Lagioni Apps: all our apps</a></p>
+<p>Microsoft Word, Google Docs, Pages, InDesign and other product names are trademarks of their respective owners. They are named here only to describe how to export accessible PDFs.</p>
+<p>© 2026 Corrado Lagioni.</p>
+</div>
+</footer>
+</body>
+</html>

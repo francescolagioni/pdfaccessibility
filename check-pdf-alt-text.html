@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to check alt text in a PDF (and whether it is any good)</title>
+<meta name="description" content="Find the images in a PDF that have no alternative text, read the ones that do, and add or fix alt text in Word, Pages or InDesign.">
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="style.css">
+<link rel="canonical" href="https://francescolagioni.github.io/pdfaccessibility/check-pdf-alt-text.html">
+<link rel="alternate" hreflang="en" href="https://francescolagioni.github.io/pdfaccessibility/check-pdf-alt-text.html">
+<link rel="alternate" hreflang="it" href="https://francescolagioni.github.io/pdfaccessibility/it/check-pdf-alt-text.html">
+<link rel="alternate" hreflang="de" href="https://francescolagioni.github.io/pdfaccessibility/de/check-pdf-alt-text.html">
+<link rel="alternate" hreflang="fr" href="https://francescolagioni.github.io/pdfaccessibility/fr/check-pdf-alt-text.html">
+<link rel="alternate" hreflang="es" href="https://francescolagioni.github.io/pdfaccessibility/es/check-pdf-alt-text.html">
+<link rel="alternate" hreflang="x-default" href="https://francescolagioni.github.io/pdfaccessibility/check-pdf-alt-text.html">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"PDF Accessibility Checker","operatingSystem":"macOS 14 or later, iPadOS 17 or later","applicationCategory":"BusinessApplication","url":"https://apps.apple.com/app/id6824969140","inLanguage":"en","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"Corrado Lagioni"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"en","mainEntity":[{"@type":"Question","name":"Can software tell whether alt text is good?","acceptedAnswer":{"@type":"Answer","text":"No. It can tell whether alt text is there, and it flags texts that look like file names, are too generic or repeat. Whether a text describes the image well is for a person to decide, in Manual Checks."}},{"@type":"Question","name":"Do decorative images need alt text?","acceptedAnswer":{"@type":"Answer","text":"No. They should be marked as decorative (artifact), so that a screen reader skips them."}},{"@type":"Question","name":"Can I add alt text directly to the PDF with this app?","acceptedAnswer":{"@type":"Answer","text":"No. Alt text is added in the original document, then the PDF is exported again. The app shows which images need it."}}]}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="site-header">
+<div class="wrap header-inner">
+<a class="brand" href="index.html">PDF Accessibility Checker</a>
+<nav aria-label="Main">
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="guide.html">Guide</a></li>
+<li><a href="articles.html">Articles</a></li>
+<li><a href="support.html">Support</a></li>
+<li><a href="privacy.html">Privacy</a></li>
+<li class="lang"><a href="it/check-pdf-alt-text.html" hreflang="it" lang="it" aria-label="Leggi questa pagina in italiano">Italiano</a></li>
+</ul>
+</nav>
+</div>
+</header>
+<main id="main" tabindex="-1">
+<div class="wrap">
+<article>
+<h1>How to check the alt text of the images in a PDF</h1>
+<p class="meta">Updated December 2026.</p>
+<p class="lead">There are two questions. Does every image have alternative text? Software answers that in seconds. Does the text say something useful? Only a person can answer that. A chart described as "image1.png" passes the first test and fails the second.</p>
+
+<h2>Where alt text lives in a PDF</h2>
+<p>In a tagged PDF each image is a Figure tag, and its alternative text is stored with the tag. If the PDF has no tags, the images cannot have alt text at all: start with <a href="fix-untagged-pdf.html">fixing the missing tags</a>.</p>
+<h2>Without an app</h2>
+<p>A commercial PDF editor shows the alternative text in the properties of each Figure tag, one image at a time. veraPDF, free and open source, reports Figure tags without alternative text as a PDF/UA failure, in technical terms. A screen reader lets you hear what each image says, but it takes time on a long document.</p>
+<h2>With PDF Accessibility Checker</h2>
+<ol>
+<li>Open the PDF. In <strong>Problems</strong>, <em>Image without alternative text</em> lists the images with nothing to say, and the pages where they are.</li>
+<li>Go to <strong>Manual Checks</strong>. Under <em>Alternative text describes each image</em> the app shows the images one at a time (<em>Image 3 of 12</em>, with the page), each with a preview and its alternative text, or <em>None</em>. Move with <strong>Previous Image</strong> and <strong>Next Image</strong>; on Mac also with Command and the left or right arrow.</li>
+<li>Some texts come with a warning: <em>Looks like a file name</em> ("image1.png", "DSC_0042"), <em>Too generic to describe anything</em> ("image", "photo"), <em>The same text is used for several images</em>.</li>
+<li>For each image choose <em>Describes the image</em>, <em>Needs rewriting</em> or <em>Decorative</em>. When every image has an answer, the check becomes <em>Checked</em>, or <em>Needs fixing</em> if at least one answer is not <em>Describes the image</em>.</li>
+<li>The <strong>Screen Reader</strong> tab shows where each description falls in the reading order. An image without one appears as <em>Image, no alternative text</em>.</li>
+</ol>
+<h2>What a useful description looks like</h2>
+<p>Describe what the image tells the reader, not what it looks like. For a chart: "Bar chart: sales rose every quarter, from 2.1 to 3.4 million." rather than "Chart". For a logo or a decorative line: no text, mark it as decorative, so the screen reader skips it.</p>
+<h2>Add or fix the alt text in the original document</h2>
+<ul>
+<li><strong>Word:</strong> right-click the image &gt; View Alt Text, write a description or tick "Mark as decorative".</li>
+<li><strong>Pages:</strong> Format &gt; Image &gt; Description. Check the exported PDF: Pages may still not tag the image.</li>
+<li><strong>InDesign:</strong> Object &gt; Object Export Options &gt; Alt Text, or mark the image as Artifact if it is decorative.</li>
+</ul>
+<p>Then export the PDF again and check it once more.</p>
+
+<p><a class="button" href="https://apps.apple.com/app/id6824969140">PDF Accessibility Checker on the App Store</a></p>
+<p class="note">Free to download for Mac (macOS 14 or later) and iPad (iPadOS 17 or later). Pro is a one-time purchase, no subscription, and the same purchase works on Mac and iPad.</p>
+
+<h2>Questions and answers</h2>
+<h3>Can software tell whether alt text is good?</h3>
+<p>No. It can tell whether alt text is there, and it flags texts that look like file names, are too generic or repeat. Whether a text describes the image well is for a person to decide, in Manual Checks.</p>
+<h3>Do decorative images need alt text?</h3>
+<p>No. They should be marked as decorative (artifact), so that a screen reader skips them.</p>
+<h3>Can I add alt text directly to the PDF with this app?</h3>
+<p>No. Alt text is added in the original document, then the PDF is exported again. The app shows which images need it.</p>
+</article>
+</div>
+</main>
+<footer class="site-footer">
+<div class="wrap">
+<p class="disclaimer">PDF Accessibility Checker helps you check the accessibility of PDF files. It does not certify legal conformance with any law or standard.</p>
+<p>More guides: <a href="pdf-accessibility-checker-ipad.html">Check PDF accessibility on iPad</a> · <a href="fix-untagged-pdf.html">Fix a PDF that has no tags</a> · <a href="check-pdf-reading-order.html">Check the reading order of a PDF</a> · <a href="batch-check-pdf-accessibility.html">Check many PDFs at once</a></p>
+<p>This page in other languages: <a href="it/check-pdf-alt-text.html" hreflang="it" lang="it">Italiano</a> · <a href="de/check-pdf-alt-text.html" hreflang="de" lang="de">Deutsch</a> · <a href="fr/check-pdf-alt-text.html" hreflang="fr" lang="fr">Français</a> · <a href="es/check-pdf-alt-text.html" hreflang="es" lang="es">Español</a></p>
+<p><a href="privacy.html">Privacy policy</a> · <a href="support.html">Support and FAQ</a> · <a href="https://francescolagioni.github.io/pdfcompare/apps.html">Lagioni Apps: all our apps</a></p>
+<p>Microsoft Word, Google Docs, Pages, InDesign and other product names are trademarks of their respective owners. They are named here only to describe how to export accessible PDFs.</p>
+<p>© 2026 Corrado Lagioni.</p>
+</div>
+</footer>
+</body>
+</html>

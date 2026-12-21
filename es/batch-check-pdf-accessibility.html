@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Comprobar la accesibilidad de muchos PDF a la vez (Mac e iPad)</title>
+<meta name="description" content="Cómo comprobar la accesibilidad de una carpeta entera de PDF en un Mac o iPad y exportar los resultados a una hoja de cálculo como CSV.">
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="../style.css">
+<link rel="canonical" href="https://francescolagioni.github.io/pdfaccessibility/es/batch-check-pdf-accessibility.html">
+<link rel="alternate" hreflang="en" href="https://francescolagioni.github.io/pdfaccessibility/batch-check-pdf-accessibility.html">
+<link rel="alternate" hreflang="it" href="https://francescolagioni.github.io/pdfaccessibility/it/batch-check-pdf-accessibility.html">
+<link rel="alternate" hreflang="de" href="https://francescolagioni.github.io/pdfaccessibility/de/batch-check-pdf-accessibility.html">
+<link rel="alternate" hreflang="fr" href="https://francescolagioni.github.io/pdfaccessibility/fr/batch-check-pdf-accessibility.html">
+<link rel="alternate" hreflang="es" href="https://francescolagioni.github.io/pdfaccessibility/es/batch-check-pdf-accessibility.html">
+<link rel="alternate" hreflang="x-default" href="https://francescolagioni.github.io/pdfaccessibility/batch-check-pdf-accessibility.html">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"PDF Accessibility Checker","operatingSystem":"macOS 14 or later, iPadOS 17 or later","applicationCategory":"BusinessApplication","url":"https://apps.apple.com/app/id6824969140","inLanguage":"es","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"Corrado Lagioni"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"es","mainEntity":[{"@type":"Question","name":"¿Incluye los PDF de las subcarpetas?","acceptedAnswer":{"@type":"Answer","text":"Sí. Al abrir una carpeta, se comprueban los PDF que contiene, a cualquier profundidad."}},{"@type":"Question","name":"¿Se suben los archivos?","acceptedAnswer":{"@type":"Answer","text":"No. Todas las comprobaciones se ejecutan en su Mac o iPad."}},{"@type":"Question","name":"¿Está disponible la comprobación de varios archivos en la versión gratuita?","acceptedAnswer":{"@type":"Answer","text":"No. La versión gratuita comprueba un archivo cada vez. Varios archivos y carpetas forman parte de Pro."}}]}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido principal</a>
+<header class="site-header">
+<div class="wrap header-inner">
+<a class="brand" href="../index.html">PDF Accessibility Checker</a>
+<nav aria-label="Principal">
+<ul>
+<li><a href="../index.html">Inicio</a></li>
+<li><a href="../guide.html">Guía</a></li>
+<li><a href="../articles.html">Artículos</a></li>
+<li><a href="../support.html">Soporte</a></li>
+<li><a href="../privacy.html">Privacidad</a></li>
+<li class="lang"><a href="../batch-check-pdf-accessibility.html" hreflang="en" lang="en" aria-label="Read this page in English">English</a></li>
+</ul>
+</nav>
+</div>
+</header>
+<main id="main" tabindex="-1">
+<div class="wrap">
+<article>
+<h1>Cómo comprobar la accesibilidad de muchos PDF a la vez</h1>
+<p class="meta">Actualizado en diciembre de 2026.</p>
+<p class="lead">El archivo del sitio web, los informes del año pasado, los formularios que envió un cliente: cuando hay cincuenta PDF, abrirlos uno a uno no es una opción. Lo que necesita es una lista de qué archivos tienen problemas y cuáles no, y un informe que pueda entregar.</p>
+
+<h2>Sin esta app</h2>
+<p>veraPDF, gratuito y de código abierto, puede validar muchos archivos según PDF/UA desde su interfaz o desde la línea de comandos. Sus informes están escritos para especialistas: números de regla y nombres de objetos PDF. Algunos editores de PDF comerciales también pueden comprobar archivos por lotes.</p>
+<h2>Con PDF Accessibility Checker Pro en Mac</h2>
+<ol>
+<li>Elija Archivo &gt; <strong>Abrir…</strong> (Comando-O) y seleccione varios PDF o carpetas enteras. También se incluyen los PDF de las subcarpetas. Puede arrastrar archivos y carpetas a la ventana.</li>
+<li>O empiece desde el Finder: seleccione los PDF o una carpeta, haga Control-clic y elija Acciones rápidas &gt; <strong>Comprobar accesibilidad</strong>.</li>
+<li>Cada archivo aparece en la lista. Seleccione uno para ver sus <strong>Problemas</strong>, su <strong>Lector de pantalla</strong> y sus <strong>Comprobaciones manuales</strong>.</li>
+<li>Cuando haya varios archivos abiertos, elija <strong>Exportar todos los informes…</strong> en la barra de herramientas: un solo informe, en PDF o CSV, con un resumen y los resultados de cada archivo.</li>
+</ol>
+<h2>En iPad</h2>
+<p>Con Pro, toque <strong>Abrir archivos o carpetas…</strong> y elija archivos o carpetas en Archivos. El resto funciona como en el Mac, incluido <strong>Exportar todos los informes…</strong>.</p>
+<h2>Qué contiene el CSV</h2>
+<p>Una fila por problema, con las columnas Archivo, Nivel, Categoría, Problema, Apariciones, Páginas, Regla y Explicación, además de las comprobaciones manuales. Ábralo en Numbers o Excel, filtre por nivel y tendrá una lista de trabajo por archivo.</p>
+<p>La versión gratuita comprueba un archivo cada vez. Pro es una compra única, sin suscripción.</p>
+
+<p><a class="button" href="https://apps.apple.com/app/id6824969140">PDF Accessibility Checker en el App Store</a></p>
+<p class="note">Descarga gratuita para Mac (macOS 14 o posterior) e iPad (iPadOS 17 o posterior). Pro es una compra única, sin suscripción, y la misma compra sirve en Mac y en iPad.</p>
+
+<h2>Preguntas y respuestas</h2>
+<h3>¿Incluye los PDF de las subcarpetas?</h3>
+<p>Sí. Al abrir una carpeta, se comprueban los PDF que contiene, a cualquier profundidad.</p>
+<h3>¿Se suben los archivos?</h3>
+<p>No. Todas las comprobaciones se ejecutan en su Mac o iPad.</p>
+<h3>¿Está disponible la comprobación de varios archivos en la versión gratuita?</h3>
+<p>No. La versión gratuita comprueba un archivo cada vez. Varios archivos y carpetas forman parte de Pro.</p>
+</article>
+</div>
+</main>
+<footer class="site-footer">
+<div class="wrap">
+<p class="disclaimer">PDF Accessibility Checker le ayuda a comprobar la accesibilidad de los archivos PDF. No certifica el cumplimiento legal de ninguna ley ni norma.</p>
+<p>Más guías: <a href="pdf-accessibility-checker-ipad.html">Comprobar la accesibilidad de un PDF en iPad</a> · <a href="fix-untagged-pdf.html">Corregir un PDF sin etiquetas</a> · <a href="check-pdf-alt-text.html">Comprobar el texto alternativo de un PDF</a> · <a href="check-pdf-reading-order.html">Comprobar el orden de lectura de un PDF</a></p>
+<p>Esta página en otros idiomas: <a href="../batch-check-pdf-accessibility.html" hreflang="en" lang="en">English</a> · <a href="../it/batch-check-pdf-accessibility.html" hreflang="it" lang="it">Italiano</a> · <a href="../de/batch-check-pdf-accessibility.html" hreflang="de" lang="de">Deutsch</a> · <a href="../fr/batch-check-pdf-accessibility.html" hreflang="fr" lang="fr">Français</a></p>
+<p><a href="../privacy.html">Política de privacidad</a> · <a href="../support.html">Soporte y preguntas frecuentes</a> · <a href="https://francescolagioni.github.io/pdfcompare/apps.html">Lagioni Apps: todas nuestras apps</a></p>
+<p>Microsoft Word, Google Docs, Pages, InDesign y otros nombres de productos son marcas de sus respectivos propietarios. Se citan aquí solo para describir cómo exportar PDF accesibles.</p>
+<p>© 2026 Corrado Lagioni.</p>
+</div>
+</footer>
+</body>
+</html>

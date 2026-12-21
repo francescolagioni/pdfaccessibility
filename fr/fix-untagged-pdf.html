@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PDF sans balises : comment corriger un PDF non balisé</title>
+<meta name="description" content="Pourquoi un PDF n’a pas de balises et comment le corriger : exportez-le à nouveau avec balises depuis Word, Pages, InDesign ou Google Docs, ou faites un OCR.">
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="../style.css">
+<link rel="canonical" href="https://francescolagioni.github.io/pdfaccessibility/fr/fix-untagged-pdf.html">
+<link rel="alternate" hreflang="en" href="https://francescolagioni.github.io/pdfaccessibility/fix-untagged-pdf.html">
+<link rel="alternate" hreflang="it" href="https://francescolagioni.github.io/pdfaccessibility/it/fix-untagged-pdf.html">
+<link rel="alternate" hreflang="de" href="https://francescolagioni.github.io/pdfaccessibility/de/fix-untagged-pdf.html">
+<link rel="alternate" hreflang="fr" href="https://francescolagioni.github.io/pdfaccessibility/fr/fix-untagged-pdf.html">
+<link rel="alternate" hreflang="es" href="https://francescolagioni.github.io/pdfaccessibility/es/fix-untagged-pdf.html">
+<link rel="alternate" hreflang="x-default" href="https://francescolagioni.github.io/pdfaccessibility/fix-untagged-pdf.html">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"PDF Accessibility Checker","operatingSystem":"macOS 14 or later, iPadOS 17 or later","applicationCategory":"BusinessApplication","url":"https://apps.apple.com/app/id6824969140","inLanguage":"fr","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"Corrado Lagioni"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"fr","mainEntity":[{"@type":"Question","name":"Un PDF sans balises est-il accessible ?","acceptedAnswer":{"@type":"Answer","text":"Pas pour les personnes qui utilisent un lecteur d’écran. Sans balises, il n’y a ni titres pour naviguer, ni ordre de lecture, ni descriptions des images. PDF/UA exige un PDF balisé."}},{"@type":"Question","name":"« Save as PDF » sur Mac crée-t-il un PDF balisé ?","acceptedAnswer":{"@type":"Answer","text":"File > Print > Save as PDF n’écrit pas de balises. Utilisez la commande d’export du programme qui a créé le document, avec son option d’accessibilité activée."}},{"@type":"Question","name":"PDF Accessibility Checker peut-il ajouter les balises manquantes ?","acceptedAnswer":{"@type":"Answer","text":"Non. Il les détecte et vous indique comment exporter à nouveau le document avec balises. Ses corrections portent uniquement sur la langue, le titre et les métadonnées."}}]}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu principal</a>
+<header class="site-header">
+<div class="wrap header-inner">
+<a class="brand" href="../index.html">PDF Accessibility Checker</a>
+<nav aria-label="Principal">
+<ul>
+<li><a href="../index.html">Accueil</a></li>
+<li><a href="../guide.html">Guide</a></li>
+<li><a href="../articles.html">Articles</a></li>
+<li><a href="../support.html">Assistance</a></li>
+<li><a href="../privacy.html">Confidentialité</a></li>
+<li class="lang"><a href="../fix-untagged-pdf.html" hreflang="en" lang="en" aria-label="Read this page in English">English</a></li>
+</ul>
+</nav>
+</div>
+</header>
+<main id="main" tabindex="-1">
+<div class="wrap">
+<article>
+<h1>Comment corriger un PDF sans balises</h1>
+<p class="meta">Mis à jour en décembre 2026.</p>
+<p class="lead">Les balises sont la structure cachée d’un PDF : titres, paragraphes, listes, tableaux et images avec leurs descriptions. Un lecteur d’écran les suit. Sans balises, il ne peut que deviner l’ordre d’après la mise en page, et les images ne disent rien. La solution fiable se trouve presque toujours dans le programme qui a créé le PDF, pas dans le PDF.</p>
+
+<h2>Comment savoir si un PDF a des balises</h2>
+<p>Un éditeur PDF commercial affiche l’arborescence des balises dans un panneau dédié ; si le panneau est vide, il n’y a pas de balises. PDF Accessibility Checker le dit en termes simples : l’onglet <strong>Problèmes</strong> signale que le document n’a pas de balises, et l’onglet <strong>Lecteur d’écran</strong> affiche <em>Il n’y a aucune balise à lire</em>. Un PDF peut aussi être balisé en partie : l’app signale alors <em>Contenu non balisé</em>, c’est-à-dire du texte ou des graphiques qui ne sont ni balisés ni marqués comme décoratifs.</p>
+<h2>Pourquoi cela arrive</h2>
+<ul>
+<li>Le PDF a été créé avec File &gt; Print &gt; Save as PDF. L’impression en PDF n’écrit jamais de balises.</li>
+<li>Dans Word, le PDF a été enregistré avec « Best for printing ».</li>
+<li>Le document est un scan : les pages sont des images, il n’y a pas de texte à baliser.</li>
+<li>Le programme qui l’a exporté n’écrit pas de balises, ou l’option était désactivée.</li>
+</ul>
+<h2>Exportez-le à nouveau, avec balises</h2>
+<h3>Word sur Mac</h3>
+<p>File &gt; Save As, choisissez PDF, sélectionnez « Best for electronic distribution and accessibility », puis Export.</p>
+<h3>Word sur Windows</h3>
+<p>Enregistrez en PDF et, sous Options, laissez cochée l’option « Document structure tags for accessibility ». N’utilisez pas File &gt; Print.</p>
+<h3>Pages</h3>
+<p>File &gt; Export To &gt; PDF, ouvrez Advanced Options et réglez Accessibility sur On. Vérifiez le résultat : Pages peut laisser du contenu non balisé et ne définit pas toujours le titre et la langue du document.</p>
+<h3>InDesign</h3>
+<p>File &gt; Export &gt; Adobe PDF (Interactive or Print), activez « Create Tagged PDF » et utilisez le panneau Articles pour définir l’ordre de lecture.</p>
+<h3>Google Docs</h3>
+<p>Le téléchargement en PDF ne conserve pas toujours les balises. Téléchargez le document en .docx et enregistrez le PDF depuis Word.</p>
+<h3>Scans</h3>
+<p>Lancez d’abord la reconnaissance de texte (OCR), puis balisez le résultat. Mieux encore, exportez à nouveau depuis le document d’origine si vous l’avez.</p>
+<h2>Peut-on ajouter des balises au PDF après coup ?</h2>
+<p>Oui, avec les outils de balisage d’un éditeur PDF commercial, mais c’est un travail lent sur chaque page, et chaque modification doit être vérifiée à la main. Si le document source existe, l’exporter à nouveau est plus rapide et donne un meilleur résultat.</p>
+<h2>Ce que PDF Accessibility Checker fait et ne fait pas</h2>
+<p>Il repère les balises manquantes ou partielles, montre les pages concernées et explique comment les corriger dans le programme d’origine. Il n’ajoute pas de balises. Ses corrections automatiques (Pro) portent sur la langue, le titre et les métadonnées, enregistrés dans un nouveau fichier. L’original n’est pas modifié.</p>
+<p class="note">Les noms des menus et des options des autres programmes sont donnés en anglais ; dans votre langue, ils peuvent porter un autre nom.</p>
+
+<p><a class="button" href="https://apps.apple.com/app/id6824969140">PDF Accessibility Checker sur l’App Store</a></p>
+<p class="note">Téléchargement gratuit pour Mac (macOS 14 ou ultérieur) et iPad (iPadOS 17 ou ultérieur). Pro est un achat unique, sans abonnement, et le même achat fonctionne sur Mac et sur iPad.</p>
+
+<h2>Questions et réponses</h2>
+<h3>Un PDF sans balises est-il accessible ?</h3>
+<p>Pas pour les personnes qui utilisent un lecteur d’écran. Sans balises, il n’y a ni titres pour naviguer, ni ordre de lecture, ni descriptions des images. PDF/UA exige un PDF balisé.</p>
+<h3>« Save as PDF » sur Mac crée-t-il un PDF balisé ?</h3>
+<p>File &gt; Print &gt; Save as PDF n’écrit pas de balises. Utilisez la commande d’export du programme qui a créé le document, avec son option d’accessibilité activée.</p>
+<h3>PDF Accessibility Checker peut-il ajouter les balises manquantes ?</h3>
+<p>Non. Il les détecte et vous indique comment exporter à nouveau le document avec balises. Ses corrections portent uniquement sur la langue, le titre et les métadonnées.</p>
+</article>
+</div>
+</main>
+<footer class="site-footer">
+<div class="wrap">
+<p class="disclaimer">PDF Accessibility Checker vous aide à vérifier l’accessibilité des fichiers PDF. Il ne certifie pas la conformité légale à une loi ou à une norme.</p>
+<p>Autres guides: <a href="pdf-accessibility-checker-ipad.html">Vérifier l’accessibilité d’un PDF sur iPad</a> · <a href="check-pdf-alt-text.html">Vérifier le texte alternatif d’un PDF</a> · <a href="check-pdf-reading-order.html">Vérifier l’ordre de lecture d’un PDF</a> · <a href="batch-check-pdf-accessibility.html">Vérifier plusieurs PDF à la fois</a></p>
+<p>Cette page dans d’autres langues: <a href="../fix-untagged-pdf.html" hreflang="en" lang="en">English</a> · <a href="../it/fix-untagged-pdf.html" hreflang="it" lang="it">Italiano</a> · <a href="../de/fix-untagged-pdf.html" hreflang="de" lang="de">Deutsch</a> · <a href="../es/fix-untagged-pdf.html" hreflang="es" lang="es">Español</a></p>
+<p><a href="../privacy.html">Politique de confidentialité</a> · <a href="../support.html">Assistance et FAQ</a> · <a href="https://francescolagioni.github.io/pdfcompare/apps.html">Lagioni Apps : toutes nos apps</a></p>
+<p>Microsoft Word, Google Docs, Pages, InDesign et les autres noms de produits sont des marques de leurs propriétaires respectifs. Ils sont cités ici uniquement pour décrire comment exporter des PDF accessibles.</p>
+<p>© 2026 Corrado Lagioni.</p>
+</div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vérifier l’accessibilité d’un PDF sur iPad, hors ligne</title>
+<meta name="description" content="Comment vérifier qu’un PDF est accessible sur iPad : balises, texte alternatif, ordre de lecture, titre et langue, sans envoyer le fichier.">
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="../style.css">
+<link rel="canonical" href="https://francescolagioni.github.io/pdfaccessibility/fr/pdf-accessibility-checker-ipad.html">
+<link rel="alternate" hreflang="en" href="https://francescolagioni.github.io/pdfaccessibility/pdf-accessibility-checker-ipad.html">
+<link rel="alternate" hreflang="it" href="https://francescolagioni.github.io/pdfaccessibility/it/pdf-accessibility-checker-ipad.html">
+<link rel="alternate" hreflang="de" href="https://francescolagioni.github.io/pdfaccessibility/de/pdf-accessibility-checker-ipad.html">
+<link rel="alternate" hreflang="fr" href="https://francescolagioni.github.io/pdfaccessibility/fr/pdf-accessibility-checker-ipad.html">
+<link rel="alternate" hreflang="es" href="https://francescolagioni.github.io/pdfaccessibility/es/pdf-accessibility-checker-ipad.html">
+<link rel="alternate" hreflang="x-default" href="https://francescolagioni.github.io/pdfaccessibility/pdf-accessibility-checker-ipad.html">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"PDF Accessibility Checker","operatingSystem":"macOS 14 or later, iPadOS 17 or later","applicationCategory":"BusinessApplication","url":"https://apps.apple.com/app/id6824969140","inLanguage":"fr","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"Corrado Lagioni"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"fr","mainEntity":[{"@type":"Question","name":"Fonctionne-t-il sur iPhone ?","acceptedAnswer":{"@type":"Answer","text":"Non. PDF Accessibility Checker est conçu pour l’iPad (iPadOS 17 ou ultérieur) et le Mac (macOS 14 ou ultérieur)."}},{"@type":"Question","name":"Mon PDF est-il envoyé à un serveur ?","acceptedAnswer":{"@type":"Answer","text":"Non. Les vérifications se font entièrement sur l’iPad et le fichier y reste."}},{"@type":"Question","name":"Certifie-t-il la conformité PDF/UA ?","acceptedAnswer":{"@type":"Answer","text":"Non. Il vérifie les règles qu’un logiciel peut contrôler et liste le reste comme vérifications manuelles. Il ne délivre aucun certificat de conformité à une loi ou à une norme."}}]}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu principal</a>
+<header class="site-header">
+<div class="wrap header-inner">
+<a class="brand" href="../index.html">PDF Accessibility Checker</a>
+<nav aria-label="Principal">
+<ul>
+<li><a href="../index.html">Accueil</a></li>
+<li><a href="../guide.html">Guide</a></li>
+<li><a href="../articles.html">Articles</a></li>
+<li><a href="../support.html">Assistance</a></li>
+<li><a href="../privacy.html">Confidentialité</a></li>
+<li class="lang"><a href="../pdf-accessibility-checker-ipad.html" hreflang="en" lang="en" aria-label="Read this page in English">English</a></li>
+</ul>
+</nav>
+</div>
+</header>
+<main id="main" tabindex="-1">
+<div class="wrap">
+<article>
+<h1>Comment vérifier l’accessibilité d’un PDF sur iPad</h1>
+<p class="meta">Mis à jour en décembre 2026.</p>
+<p class="lead">Le PDF arrive le plus souvent dans Mail ou dans Fichiers, loin du programme qui l’a créé, et la plupart des outils de vérification sont des programmes pour ordinateur. PDF Accessibility Checker fonctionne sur l’iPad et vérifie le fichier sur place, sans l’envoyer ailleurs.</p>
+
+<h2>Ce que vous pouvez constater sans app</h2>
+<p>Activez VoiceOver (Réglages &gt; Accessibilité &gt; VoiceOver) et ouvrez le PDF dans Fichiers. Vous entendez à peu près ce qu’entend une personne qui utilise un lecteur d’écran : le texte arrive-t-il dans un ordre cohérent, et les images sont-elles annoncées ? VoiceOver ne dit pas pourquoi : le fichier a-t-il des balises, chaque image a-t-elle un texte alternatif, le document a-t-il un titre et une langue ? Pour cela, il faut un outil de vérification.</p>
+<h2>Vérifier le PDF avec PDF Accessibility Checker</h2>
+<ol>
+<li>Ouvrez l’app et touchez <strong>Ouvrir un PDF…</strong>. Vous pouvez aussi envoyer le PDF depuis Fichiers, Mail ou Safari avec Partager ou Ouvrir dans, ou le faire glisser sur l’app.</li>
+<li>L’onglet <strong>Problèmes</strong> liste ce que l’app a trouvé, en trois niveaux : erreurs, avertissements et points à examiner. Chaque problème indique où il se trouve et, sous <strong>Comment corriger dans le document d’origine</strong>, ce qu’il faut changer dans Word, Pages ou InDesign.</li>
+<li>L’onglet <strong>Lecteur d’écran</strong> montre le texte dans l’ordre où un lecteur d’écran le lirait. Une image sans description apparaît comme <em>Image sans texte alternatif</em>. <strong>Lire à voix haute</strong> lit le texte à partir de la ligne sélectionnée.</li>
+<li>L’onglet <strong>Vérifications manuelles</strong> liste ce qu’un logiciel ne peut pas décider à votre place, par exemple si le texte alternatif décrit vraiment chaque image.</li>
+</ol>
+<p>Tout se passe sur l’iPad. Le fichier n’est pas envoyé et vous n’avez pas besoin de connexion.</p>
+<h2>Ce que Pro ajoute sur iPad</h2>
+<ul>
+<li><strong>Corriger…</strong> définit la langue et le titre et répare les métadonnées, puis <strong>Enregistrer la copie corrigée…</strong> vous laisse choisir où enregistrer le nouveau fichier dans Fichiers. L’original n’est jamais modifié.</li>
+<li><strong>Exporter le rapport…</strong> enregistre le rapport en PDF ou en CSV, à envoyer à la personne qui a créé le document.</li>
+<li><strong>Ouvrir des fichiers ou des dossiers…</strong> vérifie plusieurs PDF, ou des dossiers entiers, en une seule fois.</li>
+</ul>
+<p>Pro est un achat unique. La même app fonctionne sur Mac, et l’achat débloque Pro sur les deux.</p>
+
+<p><a class="button" href="https://apps.apple.com/app/id6824969140">PDF Accessibility Checker sur l’App Store</a></p>
+<p class="note">Téléchargement gratuit pour Mac (macOS 14 ou ultérieur) et iPad (iPadOS 17 ou ultérieur). Pro est un achat unique, sans abonnement, et le même achat fonctionne sur Mac et sur iPad.</p>
+
+<h2>Questions et réponses</h2>
+<h3>Fonctionne-t-il sur iPhone ?</h3>
+<p>Non. PDF Accessibility Checker est conçu pour l’iPad (iPadOS 17 ou ultérieur) et le Mac (macOS 14 ou ultérieur).</p>
+<h3>Mon PDF est-il envoyé à un serveur ?</h3>
+<p>Non. Les vérifications se font entièrement sur l’iPad et le fichier y reste.</p>
+<h3>Certifie-t-il la conformité PDF/UA ?</h3>
+<p>Non. Il vérifie les règles qu’un logiciel peut contrôler et liste le reste comme vérifications manuelles. Il ne délivre aucun certificat de conformité à une loi ou à une norme.</p>
+</article>
+</div>
+</main>
+<footer class="site-footer">
+<div class="wrap">
+<p class="disclaimer">PDF Accessibility Checker vous aide à vérifier l’accessibilité des fichiers PDF. Il ne certifie pas la conformité légale à une loi ou à une norme.</p>
+<p>Autres guides: <a href="fix-untagged-pdf.html">Corriger un PDF sans balises</a> · <a href="check-pdf-alt-text.html">Vérifier le texte alternatif d’un PDF</a> · <a href="check-pdf-reading-order.html">Vérifier l’ordre de lecture d’un PDF</a> · <a href="batch-check-pdf-accessibility.html">Vérifier plusieurs PDF à la fois</a></p>
+<p>Cette page dans d’autres langues: <a href="../pdf-accessibility-checker-ipad.html" hreflang="en" lang="en">English</a> · <a href="../it/pdf-accessibility-checker-ipad.html" hreflang="it" lang="it">Italiano</a> · <a href="../de/pdf-accessibility-checker-ipad.html" hreflang="de" lang="de">Deutsch</a> · <a href="../es/pdf-accessibility-checker-ipad.html" hreflang="es" lang="es">Español</a></p>
+<p><a href="../privacy.html">Politique de confidentialité</a> · <a href="../support.html">Assistance et FAQ</a> · <a href="https://francescolagioni.github.io/pdfcompare/apps.html">Lagioni Apps : toutes nos apps</a></p>
+<p>Microsoft Word, Google Docs, Pages, InDesign et les autres noms de produits sont des marques de leurs propriétaires respectifs. Ils sont cités ici uniquement pour décrire comment exporter des PDF accessibles.</p>
+<p>© 2026 Corrado Lagioni.</p>
+</div>
+</footer>
+</body>
+</html>

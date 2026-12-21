@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PDF senza tag: come correggere un PDF non taggato</title>
+<meta name="description" content="Perché un PDF resta senza tag e come correggerlo: esportalo di nuovo con i tag da Word, Pages, InDesign o Google Docs, o usa l'OCR su una scansione.">
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="../style.css">
+<link rel="canonical" href="https://francescolagioni.github.io/pdfaccessibility/it/fix-untagged-pdf.html">
+<link rel="alternate" hreflang="en" href="https://francescolagioni.github.io/pdfaccessibility/fix-untagged-pdf.html">
+<link rel="alternate" hreflang="it" href="https://francescolagioni.github.io/pdfaccessibility/it/fix-untagged-pdf.html">
+<link rel="alternate" hreflang="de" href="https://francescolagioni.github.io/pdfaccessibility/de/fix-untagged-pdf.html">
+<link rel="alternate" hreflang="fr" href="https://francescolagioni.github.io/pdfaccessibility/fr/fix-untagged-pdf.html">
+<link rel="alternate" hreflang="es" href="https://francescolagioni.github.io/pdfaccessibility/es/fix-untagged-pdf.html">
+<link rel="alternate" hreflang="x-default" href="https://francescolagioni.github.io/pdfaccessibility/fix-untagged-pdf.html">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"PDF Accessibility Checker","operatingSystem":"macOS 14 or later, iPadOS 17 or later","applicationCategory":"BusinessApplication","url":"https://apps.apple.com/app/id6824969140","inLanguage":"it","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"Corrado Lagioni"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"it","mainEntity":[{"@type":"Question","name":"Un PDF senza tag è accessibile?","acceptedAnswer":{"@type":"Answer","text":"Non per chi usa un lettore di schermo. Senza tag non ci sono titoli tra cui spostarsi, né ordine di lettura, né descrizioni per le immagini. PDF/UA richiede un PDF con i tag."}},{"@type":"Question","name":"Salva come PDF su Mac crea un PDF con i tag?","acceptedAnswer":{"@type":"Answer","text":"File > Print > Save as PDF non scrive i tag. Usa il comando di esportazione del programma che ha creato il documento, con l'opzione di accessibilità attiva."}},{"@type":"Question","name":"PDF Accessibility Checker può aggiungere i tag mancanti?","acceptedAnswer":{"@type":"Answer","text":"No. Li rileva e ti dice come esportare di nuovo il documento con i tag. Le sue correzioni riguardano solo lingua, titolo e metadati."}}]}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Vai al contenuto principale</a>
+<header class="site-header">
+<div class="wrap header-inner">
+<a class="brand" href="index.html">PDF Accessibility Checker</a>
+<nav aria-label="Principale">
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="guide.html">Guida</a></li>
+<li><a href="articles.html">Articoli</a></li>
+<li><a href="support.html">Assistenza</a></li>
+<li><a href="privacy.html">Privacy</a></li>
+<li class="lang"><a href="../fix-untagged-pdf.html" hreflang="en" lang="en" aria-label="Read this page in English">English</a></li>
+</ul>
+</nav>
+</div>
+</header>
+<main id="main" tabindex="-1">
+<div class="wrap">
+<article>
+<h1>Come correggere un PDF senza tag</h1>
+<p class="meta">Aggiornato a dicembre 2026.</p>
+<p class="lead">I tag sono la struttura nascosta di un PDF: titoli, paragrafi, elenchi, tabelle e immagini con le loro descrizioni. Un lettore di schermo li segue. Senza tag può solo indovinare l'ordine dall'impaginazione e le immagini restano mute. La correzione affidabile sta quasi sempre nel programma che ha creato il PDF, non nel PDF.</p>
+
+<h2>Come capire se un PDF ha i tag</h2>
+<p>Un editor PDF commerciale mostra l'albero dei tag in un pannello dedicato; se il pannello è vuoto, non ci sono tag. PDF Accessibility Checker lo dice in modo chiaro: la scheda <strong>Problemi</strong> segnala che il documento non ha tag e la scheda <strong>Screen reader</strong> mostra <em>Non ci sono tag da leggere</em>. Un PDF può anche avere tag solo in parte: in quel caso l'app segnala <em>Contenuto senza tag</em>, cioè testo o grafica che non sono né taggati né contrassegnati come decorativi.</p>
+<h2>Perché succede</h2>
+<ul>
+<li>Il PDF è stato creato con File &gt; Print &gt; Save as PDF. La stampa in PDF non scrive mai i tag.</li>
+<li>In Word il PDF è stato salvato con "Best for printing".</li>
+<li>Il documento è una scansione: le pagine sono immagini, non c'è testo da taggare.</li>
+<li>Il programma che lo ha esportato non scrive i tag, oppure l'opzione era disattivata.</li>
+</ul>
+<h2>Esportalo di nuovo, con i tag</h2>
+<h3>Word su Mac</h3>
+<p>File &gt; Save As, scegli PDF, seleziona "Best for electronic distribution and accessibility", poi Export.</p>
+<h3>Word su Windows</h3>
+<p>Salva come PDF e, in Options, lascia spuntata la voce "Document structure tags for accessibility". Non usare File &gt; Print.</p>
+<h3>Pages</h3>
+<p>File &gt; Export To &gt; PDF, apri Advanced Options e imposta Accessibility su On. Controlla il risultato: Pages può lasciare del contenuto senza tag e potrebbe non impostare il titolo e la lingua del documento.</p>
+<h3>InDesign</h3>
+<p>File &gt; Export &gt; Adobe PDF (Interactive o Print), attiva "Create Tagged PDF" e usa il pannello Articles per impostare l'ordine di lettura.</p>
+<h3>Google Docs</h3>
+<p>Il download in PDF non mantiene sempre i tag. Scarica il documento come .docx e salva il PDF da Word.</p>
+<h3>Scansioni</h3>
+<p>Esegui prima il riconoscimento del testo (OCR), poi aggiungi i tag al risultato. Meglio ancora, esporta di nuovo dal documento originale, se ce l'hai.</p>
+<h2>Si possono aggiungere i tag al PDF in un secondo momento?</h2>
+<p>Sì, con gli strumenti di tagging di un editor PDF commerciale, ma è un lavoro lento su ogni pagina e ogni modifica va controllata a mano. Se il documento di partenza esiste, esportarlo di nuovo è più veloce e dà un risultato migliore.</p>
+<h2>Cosa fa e cosa non fa PDF Accessibility Checker</h2>
+<p>Trova i tag mancanti e quelli parziali, mostra le pagine interessate e spiega come correggere nel programma originale. Non aggiunge tag. Le sue correzioni automatiche (Pro) riguardano la lingua, il titolo e i metadati, salvati in un nuovo file. L'originale non viene modificato.</p>
+<p class="note">I nomi dei menu degli altri programmi sono indicati in inglese; nella tua lingua possono avere un nome diverso.</p>
+
+<p><a class="button" href="https://apps.apple.com/app/id6824969140">PDF Accessibility Checker su App Store</a></p>
+<p class="note">Download gratuito per Mac (macOS 14 o successivo) e iPad (iPadOS 17 o successivo). Pro è un acquisto una tantum, senza abbonamento, e lo stesso acquisto vale su Mac e iPad.</p>
+
+<h2>Domande e risposte</h2>
+<h3>Un PDF senza tag è accessibile?</h3>
+<p>Non per chi usa un lettore di schermo. Senza tag non ci sono titoli tra cui spostarsi, né ordine di lettura, né descrizioni per le immagini. PDF/UA richiede un PDF con i tag.</p>
+<h3>Salva come PDF su Mac crea un PDF con i tag?</h3>
+<p>File &gt; Print &gt; Save as PDF non scrive i tag. Usa il comando di esportazione del programma che ha creato il documento, con l'opzione di accessibilità attiva.</p>
+<h3>PDF Accessibility Checker può aggiungere i tag mancanti?</h3>
+<p>No. Li rileva e ti dice come esportare di nuovo il documento con i tag. Le sue correzioni riguardano solo lingua, titolo e metadati.</p>
+</article>
+</div>
+</main>
+<footer class="site-footer">
+<div class="wrap">
+<p class="disclaimer">PDF Accessibility Checker aiuta a controllare l'accessibilità dei file PDF. Non certifica la conformità legale a nessuna norma o standard.</p>
+<p>Altre guide: <a href="pdf-accessibility-checker-ipad.html">Controllare l'accessibilità dei PDF su iPad</a> · <a href="check-pdf-alt-text.html">Controllare il testo alternativo di un PDF</a> · <a href="check-pdf-reading-order.html">Controllare l'ordine di lettura di un PDF</a> · <a href="batch-check-pdf-accessibility.html">Controllare molti PDF insieme</a></p>
+<p>Questa pagina in altre lingue: <a href="../fix-untagged-pdf.html" hreflang="en" lang="en">English</a> · <a href="../de/fix-untagged-pdf.html" hreflang="de" lang="de">Deutsch</a> · <a href="../fr/fix-untagged-pdf.html" hreflang="fr" lang="fr">Français</a> · <a href="../es/fix-untagged-pdf.html" hreflang="es" lang="es">Español</a></p>
+<p><a href="privacy.html">Informativa sulla privacy</a> · <a href="support.html">Assistenza e FAQ</a> · <a href="https://francescolagioni.github.io/pdfcompare/apps.html">Lagioni Apps: tutte le nostre app</a></p>
+<p>Microsoft Word, Google Docs, Pages, InDesign e altri nomi di prodotti sono marchi dei rispettivi proprietari. Sono citati qui solo per descrivere come esportare PDF accessibili.</p>
+<p>© 2026 Corrado Lagioni.</p>
+</div>
+</footer>
+</body>
+</html>

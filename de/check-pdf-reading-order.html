@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>So prüfen Sie die Lesereihenfolge eines PDFs</title>
+<meta name="description" content="Ein PDF kann richtig aussehen und doch in falscher Reihenfolge gelesen werden. So prüfen Sie die Reihenfolge und beheben sie im Quelldokument.">
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="../style.css">
+<link rel="canonical" href="https://francescolagioni.github.io/pdfaccessibility/de/check-pdf-reading-order.html">
+<link rel="alternate" hreflang="en" href="https://francescolagioni.github.io/pdfaccessibility/check-pdf-reading-order.html">
+<link rel="alternate" hreflang="it" href="https://francescolagioni.github.io/pdfaccessibility/it/check-pdf-reading-order.html">
+<link rel="alternate" hreflang="de" href="https://francescolagioni.github.io/pdfaccessibility/de/check-pdf-reading-order.html">
+<link rel="alternate" hreflang="fr" href="https://francescolagioni.github.io/pdfaccessibility/fr/check-pdf-reading-order.html">
+<link rel="alternate" hreflang="es" href="https://francescolagioni.github.io/pdfaccessibility/es/check-pdf-reading-order.html">
+<link rel="alternate" hreflang="x-default" href="https://francescolagioni.github.io/pdfaccessibility/check-pdf-reading-order.html">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"PDF Accessibility Checker","operatingSystem":"macOS 14 or later, iPadOS 17 or later","applicationCategory":"BusinessApplication","url":"https://apps.apple.com/app/id6824969140","inLanguage":"de","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"Corrado Lagioni"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"de","mainEntity":[{"@type":"Question","name":"Warum wird mein PDF in falscher Reihenfolge gelesen, obwohl es gut aussieht?","acceptedAnswer":{"@type":"Answer","text":"Weil Screenreader der Reihenfolge der Tags folgen, nicht dem sichtbaren Layout. Spalten, Textfelder und Seitenleisten erhalten ihre Tags oft in der Reihenfolge, in der sie angelegt wurden."}},{"@type":"Question","name":"Kann die Lesereihenfolge automatisch geprüft werden?","acceptedAnswer":{"@type":"Answer","text":"Teilweise. Software findet fehlende Tags und übersprungene Überschriftenebenen. Ob die Reihenfolge sinnvoll ist, ist aber eine manuelle Prüfung."}},{"@type":"Question","name":"Ändert die App die Lesereihenfolge?","acceptedAnswer":{"@type":"Answer","text":"Nein. Sie zeigt sie an und erklärt, wo Sie sie im Originaldokument beheben."}}]}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Zum Hauptinhalt springen</a>
+<header class="site-header">
+<div class="wrap header-inner">
+<a class="brand" href="../index.html">PDF Accessibility Checker</a>
+<nav aria-label="Hauptnavigation">
+<ul>
+<li><a href="../index.html">Startseite</a></li>
+<li><a href="../guide.html">Ratgeber</a></li>
+<li><a href="../articles.html">Artikel</a></li>
+<li><a href="../support.html">Support</a></li>
+<li><a href="../privacy.html">Datenschutz</a></li>
+<li class="lang"><a href="../check-pdf-reading-order.html" hreflang="en" lang="en" aria-label="Read this page in English">English</a></li>
+</ul>
+</nav>
+</div>
+</header>
+<main id="main" tabindex="-1">
+<div class="wrap">
+<article>
+<h1>So prüfen Sie die Lesereihenfolge eines PDFs</h1>
+<p class="meta">Aktualisiert im Dezember 2026.</p>
+<p class="lead">Ein Screenreader folgt nicht dem Layout, das Sie sehen. Er folgt der Reihenfolge der Tags. Zwei Spalten, eine Seitenleiste, ein Textfeld oder eine Fußnote können mitten in einem Satz landen, und die Seite sieht trotzdem perfekt aus.</p>
+
+<h2>Ohne App</h2>
+<ul>
+<li><strong>Anhören.</strong> Öffnen Sie das PDF mit einem Screenreader, etwa VoiceOver auf Mac und iPad, und lesen Sie mit. Das ist der ehrlichste Test und der langsamste.</li>
+<li><strong>Kopieren und einfügen.</strong> Wenn Sie den ganzen Text markieren und in einen Texteditor einfügen, sehen Sie die Reihenfolge, in der der Text gespeichert ist. Das ist ein schneller Hinweis. In einem PDF mit Tags folgen Screenreader jedoch den Tags, und die können abweichen.</li>
+<li><strong>Kommerzielle PDF-Editoren</strong> zeigen den Tag-Baum und ein Reihenfolge-Fenster, die Sie lesen und umordnen können.</li>
+</ul>
+<h2>Mit PDF Accessibility Checker</h2>
+<ol>
+<li>Öffnen Sie das PDF und wechseln Sie zum Tab <strong>Screenreader</strong>. Er listet den Inhalt in der Reihenfolge der Tags auf, so wie ein Screenreader ihn antrifft: Überschriften mit ihrer Ebene (<em>Überschrift Ebene 2</em>), Listen mit ihrer Länge (<em>Liste, 4 Einträge</em>), Tabellen mit ihrer Größe (<em>Tabelle, 6 Zeilen</em>), Bilder mit ihrer Beschreibung.</li>
+<li>Lesen Sie von oben nach unten. Eine Seitenleiste mitten in einem Absatz oder eine Fußzeile zwischen zwei Sätzen fällt leicht auf.</li>
+<li>Wählen Sie eine Zeile und drücken Sie <strong>Vorlesen</strong>, um sie ab dieser Stelle in der Reihenfolge der Tags zu hören.</li>
+<li>Suchen Sie unter <strong>Probleme</strong> nach verwandten Meldungen: <em>Überschriftenebenen werden übersprungen</em> (eine H1 gefolgt von einer H3) oder <em>Inhalt ohne Tags</em>, den ein Screenreader möglicherweise überspringt oder an falscher Stelle liest.</li>
+<li>Setzen Sie unter <strong>Manuelle Prüfungen</strong> <em>Die Lesereihenfolge ist logisch</em> auf <em>Geprüft</em> oder <em>Muss korrigiert werden</em>. Bis Sie antworten, bleibt sie auf <em>Offen</em>: Die App markiert sie nie von selbst als bestanden, weil die Reihenfolge eine Einschätzung ist.</li>
+</ol>
+<p>Der Tab zeigt <em>Es gibt keine Tags zum Vorlesen</em>, wenn das PDF keine Tags hat. Dann kommt zuerst dieses Problem: Lesen Sie <a href="fix-untagged-pdf.html">wie Sie ein PDF ohne Tags korrigieren</a>.</p>
+<h2>Im Quelldokument beheben</h2>
+<ul>
+<li><strong>Word:</strong> Lassen Sie den Text im Hauptteil des Dokuments statt in frei schwebenden Textfeldern und verwenden Sie die integrierten Überschriftenformate.</li>
+<li><strong>InDesign:</strong> Legen Sie die Reihenfolge im Articles panel fest und exportieren Sie mit "Create Tagged PDF".</li>
+<li><strong>Pages:</strong> Exportieren Sie mit Accessibility auf On und prüfen Sie das Ergebnis erneut.</li>
+</ul>
+<p class="note">Menünamen anderer Programme sind auf Englisch angegeben. In Ihrer Sprache können sie anders heißen.</p>
+
+<p><a class="button" href="https://apps.apple.com/app/id6824969140">PDF Accessibility Checker im App Store</a></p>
+<p class="note">Kostenlos laden für Mac (macOS 14 oder neuer) und iPad (iPadOS 17 oder neuer). Pro ist ein einmaliger Kauf ohne Abo. Derselbe Kauf gilt auf Mac und iPad.</p>
+
+<h2>Fragen und Antworten</h2>
+<h3>Warum wird mein PDF in falscher Reihenfolge gelesen, obwohl es gut aussieht?</h3>
+<p>Weil Screenreader der Reihenfolge der Tags folgen, nicht dem sichtbaren Layout. Spalten, Textfelder und Seitenleisten erhalten ihre Tags oft in der Reihenfolge, in der sie angelegt wurden.</p>
+<h3>Kann die Lesereihenfolge automatisch geprüft werden?</h3>
+<p>Teilweise. Software findet fehlende Tags und übersprungene Überschriftenebenen. Ob die Reihenfolge sinnvoll ist, ist aber eine manuelle Prüfung.</p>
+<h3>Ändert die App die Lesereihenfolge?</h3>
+<p>Nein. Sie zeigt sie an und erklärt, wo Sie sie im Originaldokument beheben.</p>
+</article>
+</div>
+</main>
+<footer class="site-footer">
+<div class="wrap">
+<p class="disclaimer">PDF Accessibility Checker hilft Ihnen, die Barrierefreiheit von PDF-Dateien zu prüfen. Er bescheinigt nicht die rechtliche Konformität mit einem Gesetz oder Standard.</p>
+<p>Weitere Ratgeber: <a href="pdf-accessibility-checker-ipad.html">PDF-Barrierefreiheit auf dem iPad prüfen</a> · <a href="fix-untagged-pdf.html">PDF ohne Tags korrigieren</a> · <a href="check-pdf-alt-text.html">Alternativtext in einem PDF prüfen</a> · <a href="batch-check-pdf-accessibility.html">Viele PDFs auf einmal prüfen</a></p>
+<p>Diese Seite in anderen Sprachen: <a href="../check-pdf-reading-order.html" hreflang="en" lang="en">English</a> · <a href="../it/check-pdf-reading-order.html" hreflang="it" lang="it">Italiano</a> · <a href="../fr/check-pdf-reading-order.html" hreflang="fr" lang="fr">Français</a> · <a href="../es/check-pdf-reading-order.html" hreflang="es" lang="es">Español</a></p>
+<p><a href="../privacy.html">Datenschutzerklärung</a> · <a href="../support.html">Support und FAQ</a> · <a href="https://francescolagioni.github.io/pdfcompare/apps.html">Lagioni Apps: alle unsere Apps</a></p>
+<p>Microsoft Word, Google Docs, Pages, InDesign und andere Produktnamen sind Marken ihrer jeweiligen Inhaber. Sie werden hier nur genannt, um zu beschreiben, wie man barrierefreie PDFs exportiert.</p>
+<p>© 2026 Corrado Lagioni.</p>
+</div>
+</footer>
+</body>
+</html>
