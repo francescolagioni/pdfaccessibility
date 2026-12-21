@@ -21,23 +21,34 @@
 {"@context":"https://schema.org","@type":"FAQPage","inLanguage":"it","mainEntity":[{"@type":"Question","name":"Perché il mio PDF viene letto nell'ordine sbagliato anche se sembra a posto?","acceptedAnswer":{"@type":"Answer","text":"Perché i lettori di schermo seguono l'ordine dei tag, non l'impaginazione. Colonne, caselle di testo e barre laterali spesso vengono taggate nell'ordine in cui sono state create."}},{"@type":"Question","name":"L'ordine di lettura si può controllare in automatico?","acceptedAnswer":{"@type":"Answer","text":"In parte. Un software può trovare i tag mancanti e i livelli di titolo saltati, ma stabilire se l'ordine ha senso è una verifica manuale."}},{"@type":"Question","name":"L'app cambia l'ordine di lettura?","acceptedAnswer":{"@type":"Answer","text":"No. Lo mostra e spiega dove correggerlo nel documento originale."}}]}
 </script>
 </head>
-<body>
+<body class="a11y">
 <a class="skip" href="#main">Vai al contenuto principale</a>
-<header class="site-header">
-<div class="wrap header-inner">
-<a class="brand" href="index.html">PDF Accessibility Checker</a>
-<nav aria-label="Principale">
-<ul>
-<li><a href="index.html">Home</a></li>
-<li><a href="guide.html">Guida</a></li>
-<li><a href="articles.html">Articoli</a></li>
-<li><a href="support.html">Assistenza</a></li>
-<li><a href="privacy.html">Privacy</a></li>
-<li class="lang"><a href="../check-pdf-reading-order.html" hreflang="en" lang="en" aria-label="Read this page in English">English</a></li>
-</ul>
-</nav>
-</div>
-</header>
+<aside class="insp" aria-label="PDF Accessibility Checker in breve">
+    <a class="app" href="index.html"><img src="../img/icon.png" alt="" width="60" height="60"><span><b>PDF Accessibility Checker</b><small>Controllo di accessibilità dei PDF su Mac e iPad</small></span></a>
+    <div class="grp">
+        <p class="grp-h">In breve</p>
+        <dl>
+            <div><dt>Gratis</dt><dd>Controllo completo, un file alla volta</dd></div>
+            <div><dt>Pro</dt><dd>49,99 USD una tantum</dd></div>
+            <div><dt>Abbonamento</dt><dd>Nessuno</dd></div>
+            <div><dt>Account</dt><dd>Nessuno</dd></div>
+            <div><dt>Funziona offline</dt><dd>Sì</dd></div>
+            <div><dt>Richiede</dt><dd>macOS 14 o iPadOS 17 o successivi</dd></div>
+            <div><dt>Funziona su</dt><dd>Mac e iPad</dd></div>
+        </dl>
+    </div>
+    <a class="button store-btn" href="https://apps.apple.com/app/id6824969140">Scarica dall’App Store</a>
+    <nav class="side-nav" aria-label="Principale">
+        <a href="index.html">Home</a>
+        <a href="guide.html">Guida</a>
+        <a href="articles.html">Articoli</a>
+        <a href="support.html">Assistenza</a>
+        <a href="privacy.html">Privacy</a>
+        <a class="lang" href="../check-pdf-reading-order.html" hreflang="en" lang="en" aria-label="Read this page in English">English</a>
+    </nav>
+    <p class="family">Altre app dello stesso sviluppatore: <a href="https://francescolagioni.github.io/pdfcompare/apps.html">Lagioni Apps</a></p>
+</aside>
+<div class="stream" id="content">
 <main id="main" tabindex="-1">
 <div class="wrap">
 <article>
@@ -91,5 +102,6 @@
 <p>© 2026 Corrado Lagioni.</p>
 </div>
 </footer>
+</div>
 </body>
 </html>
